@@ -1,0 +1,72 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: supplier-classification-db
+    environment:
+      POSTGRES_DB: supplier_classification
+      POSTGRES_USER: supplier_admin
+      POSTGRES_PASSWORD: supplier_pass
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init-db.sql:/docker-entrypoint-initdb.d/init.sql
+    networks:
+      - supplier-network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U supplier_admin -d supplier_classification"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  supplier-service:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: supplier-classification-service
+    ports:
+      - "8080:8080"
+    environment:
+      SPRING_PROFILES_ACTIVE: docker
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_NAME: supplier_classification
+      DB_USERNAME: supplier_admin
+      DB_PASSWORD: supplier_pass
+      GOOGLE_API_KEY: ${GOOGLE_API_KEY}
+      GOOGLE_CSE_ID: ${GOOGLE_CSE_ID}
+      OPENAI_API_KEY: ${OPENAI_API_KEY}
+      JAVA_OPTS: "-Xms512m -Xmx2048m"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - supplier-network
+    volumes:
+      - ./logs:/app/logs
+      - ./uploads:/app/uploads
+    restart: unless-stopped
+
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: supplier-pgadmin
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@example.com
+      PGADMIN_DEFAULT_PASSWORD: admin
+    ports:
+      - "5050:80"
+    networks:
+      - supplier-network
+    depends_on:
+      - postgres
+    restart: unless-stopped
+
+networks:
+  supplier-network:
+    driver: bridge
+
+volumes:
+  postgres_data:
+    driver: local

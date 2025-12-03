@@ -1,0 +1,1035 @@
+2025-12-03 00:25:55 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h23m24s946ms553µs).
+2025-12-03 01:39:09 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h10m43s328ms744µs200ns).
+2025-12-03 02:52:22 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h10m13s381ms55µs900ns).
+2025-12-03 03:53:35 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=58m43s309ms915µs800ns).
+2025-12-03 04:30:20 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=33m44s66ms936µs600ns).
+2025-12-03 05:57:41 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h24m51s184ms916µs700ns).
+2025-12-03 06:49:50 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=49m9s344ms595µs).
+2025-12-03 07:18:56 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=26m6s46ms994µs600ns).
+2025-12-03 07:59:21 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=37m55s79ms571µs900ns).
+2025-12-03 11:00:30 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2h58m8s938ms684µs200ns).
+2025-12-03 11:04:02 [RMI TCP Connection(149)-127.0.0.1] INFO  o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2025-12-03 11:04:02 [RMI TCP Connection(149)-127.0.0.1] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-03 11:04:02 [RMI TCP Connection(149)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-03 11:04:02 [RMI TCP Connection(149)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-12-03 11:06:51 [main] INFO  c.a.s.SupplierClassificationApplication - Starting SupplierClassificationApplication using Java 17.0.12 with PID 19816 (C:\ProcureAnalytics\Vithal\supplier-classification-service\target\classes started by Mohan.Nethala in C:\ProcureAnalytics\Vithal\supplier-classification-service)
+2025-12-03 11:06:51 [main] DEBUG c.a.s.SupplierClassificationApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-12-03 11:06:51 [main] INFO  c.a.s.SupplierClassificationApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-03 11:06:52 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-03 11:06:53 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 266 ms. Found 11 JPA repository interfaces.
+2025-12-03 11:06:54 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-03 11:06:54 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-03 11:06:54 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-12-03 11:06:54 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-03 11:06:54 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3293 ms
+2025-12-03 11:06:54 [main] DEBUG o.s.w.f.ServerHttpObservationFilter - Filter 'webMvcObservationFilter' configured for use
+2025-12-03 11:06:55 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-03 11:06:55 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@878feb2
+2025-12-03 11:06:55 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-03 11:06:55 [main] INFO  o.f.c.i.license.VersionPrinter - Flyway Community Edition 9.22.3 by Redgate
+2025-12-03 11:06:55 [main] INFO  o.f.c.i.license.VersionPrinter - See release notes here: https://rd.gt/416ObMi
+2025-12-03 11:06:55 [main] INFO  o.f.c.i.license.VersionPrinter - 
+2025-12-03 11:06:55 [main] INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:postgresql://localhost:5432/postgres (PostgreSQL 16.10)
+2025-12-03 11:06:55 [main] WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: PostgreSQL 16.10 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2025-12-03 11:06:55 [main] INFO  o.f.core.internal.command.DbValidate - Successfully validated 2 migrations (execution time 00:00.035s)
+2025-12-03 11:06:55 [main] INFO  o.f.core.internal.command.DbMigrate - Current version of schema "public": 1
+2025-12-03 11:06:55 [main] INFO  o.f.core.internal.command.DbMigrate - Schema "public" is up to date. No migration necessary.
+2025-12-03 11:06:55 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-03 11:06:55 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-12-03 11:06:55 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-12-03 11:06:56 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-03 11:06:56 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-03 11:06:58 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-03 11:06:58 [main] ERROR o.s.o.j.LocalContainerEntityManagerFactoryBean - Failed to initialize JPA EntityManagerFactory: [PersistenceUnit: default] Unable to build Hibernate SessionFactory; nested exception is org.hibernate.tool.schema.spi.SchemaManagementException: Schema-validation: wrong column type encountered in column [name_similarity_on_url_match] in table [streamlit.enriched_ref_profile]; found [int4 (Types#INTEGER)], but expecting [float(53) (Types#FLOAT)]
+2025-12-03 11:06:58 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: [PersistenceUnit: default] Unable to build Hibernate SessionFactory; nested exception is org.hibernate.tool.schema.spi.SchemaManagementException: Schema-validation: wrong column type encountered in column [name_similarity_on_url_match] in table [streamlit.enriched_ref_profile]; found [int4 (Types#INTEGER)], but expecting [float(53) (Types#FLOAT)]
+2025-12-03 11:06:58 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-03 11:06:58 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-12-03 11:06:58 [main] INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2025-12-03 11:06:58 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-12-03 11:06:58 [main] ERROR o.s.boot.SpringApplication - Application run failed
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: [PersistenceUnit: default] Unable to build Hibernate SessionFactory; nested exception is org.hibernate.tool.schema.spi.SchemaManagementException: Schema-validation: wrong column type encountered in column [name_similarity_on_url_match] in table [streamlit.enriched_ref_profile]; found [int4 (Types#INTEGER)], but expecting [float(53) (Types#FLOAT)]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1775)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:601)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:325)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:323)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:199)
+	at org.springframework.context.support.AbstractApplicationContext.getBean(AbstractApplicationContext.java:1173)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:936)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:616)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:753)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:455)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:323)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1331)
+	at com.acceleratedinsight.supplierclassification.SupplierClassificationApplication.main(SupplierClassificationApplication.java:16)
+Caused by: jakarta.persistence.PersistenceException: [PersistenceUnit: default] Unable to build Hibernate SessionFactory; nested exception is org.hibernate.tool.schema.spi.SchemaManagementException: Schema-validation: wrong column type encountered in column [name_similarity_on_url_match] in table [streamlit.enriched_ref_profile]; found [int4 (Types#INTEGER)], but expecting [float(53) (Types#FLOAT)]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:421)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:396)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:352)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1822)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1771)
+	... 16 common frames omitted
+Caused by: org.hibernate.tool.schema.spi.SchemaManagementException: Schema-validation: wrong column type encountered in column [name_similarity_on_url_match] in table [streamlit.enriched_ref_profile]; found [int4 (Types#INTEGER)], but expecting [float(53) (Types#FLOAT)]
+	at org.hibernate.tool.schema.internal.AbstractSchemaValidator.validateColumnType(AbstractSchemaValidator.java:165)
+	at org.hibernate.tool.schema.internal.AbstractSchemaValidator.validateTable(AbstractSchemaValidator.java:152)
+	at org.hibernate.tool.schema.internal.GroupedSchemaValidatorImpl.validateTables(GroupedSchemaValidatorImpl.java:46)
+	at org.hibernate.tool.schema.internal.AbstractSchemaValidator.performValidation(AbstractSchemaValidator.java:97)
+	at org.hibernate.tool.schema.internal.AbstractSchemaValidator.doValidation(AbstractSchemaValidator.java:75)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:295)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$5(SchemaManagementToolCoordinator.java:145)
+	at java.base/java.util.HashMap.forEach(HashMap.java:1421)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:142)
+	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:37)
+	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:35)
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:295)
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:450)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1507)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:75)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:376)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:409)
+	... 20 common frames omitted
+2025-12-03 11:09:58 [main] INFO  c.a.s.SupplierClassificationApplication - Starting SupplierClassificationApplication using Java 17.0.12 with PID 20988 (C:\ProcureAnalytics\Vithal\supplier-classification-service\target\classes started by Mohan.Nethala in C:\ProcureAnalytics\Vithal\supplier-classification-service)
+2025-12-03 11:09:58 [main] DEBUG c.a.s.SupplierClassificationApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-12-03 11:09:58 [main] INFO  c.a.s.SupplierClassificationApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-03 11:10:00 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-03 11:10:01 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 359 ms. Found 11 JPA repository interfaces.
+2025-12-03 11:10:02 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-03 11:10:02 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-03 11:10:02 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-12-03 11:10:02 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-03 11:10:02 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 4155 ms
+2025-12-03 11:10:03 [main] DEBUG o.s.w.f.ServerHttpObservationFilter - Filter 'webMvcObservationFilter' configured for use
+2025-12-03 11:10:03 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-03 11:10:03 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@21698e5a
+2025-12-03 11:10:03 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-03 11:10:03 [main] INFO  o.f.c.i.license.VersionPrinter - Flyway Community Edition 9.22.3 by Redgate
+2025-12-03 11:10:03 [main] INFO  o.f.c.i.license.VersionPrinter - See release notes here: https://rd.gt/416ObMi
+2025-12-03 11:10:03 [main] INFO  o.f.c.i.license.VersionPrinter - 
+2025-12-03 11:10:03 [main] INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:postgresql://localhost:5432/postgres (PostgreSQL 16.10)
+2025-12-03 11:10:03 [main] WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: PostgreSQL 16.10 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2025-12-03 11:10:03 [main] INFO  o.f.core.internal.command.DbValidate - Successfully validated 2 migrations (execution time 00:00.035s)
+2025-12-03 11:10:04 [main] INFO  o.f.core.internal.command.DbMigrate - Current version of schema "public": 1
+2025-12-03 11:10:04 [main] INFO  o.f.core.internal.command.DbMigrate - Schema "public" is up to date. No migration necessary.
+2025-12-03 11:10:04 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-03 11:10:04 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-12-03 11:10:04 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-12-03 11:10:04 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-03 11:10:04 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-03 11:10:07 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-03 11:10:07 [main] ERROR o.s.o.j.LocalContainerEntityManagerFactoryBean - Failed to initialize JPA EntityManagerFactory: [PersistenceUnit: default] Unable to build Hibernate SessionFactory; nested exception is org.hibernate.tool.schema.spi.SchemaManagementException: Schema-validation: missing column [corelist] in table [streamlit.supplier_master]
+2025-12-03 11:10:07 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: [PersistenceUnit: default] Unable to build Hibernate SessionFactory; nested exception is org.hibernate.tool.schema.spi.SchemaManagementException: Schema-validation: missing column [corelist] in table [streamlit.supplier_master]
+2025-12-03 11:10:07 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-03 11:10:07 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-12-03 11:10:07 [main] INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2025-12-03 11:10:07 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-12-03 11:10:07 [main] ERROR o.s.boot.SpringApplication - Application run failed
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: [PersistenceUnit: default] Unable to build Hibernate SessionFactory; nested exception is org.hibernate.tool.schema.spi.SchemaManagementException: Schema-validation: missing column [corelist] in table [streamlit.supplier_master]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1775)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:601)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:325)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:323)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:199)
+	at org.springframework.context.support.AbstractApplicationContext.getBean(AbstractApplicationContext.java:1173)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:936)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:616)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:753)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:455)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:323)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1331)
+	at com.acceleratedinsight.supplierclassification.SupplierClassificationApplication.main(SupplierClassificationApplication.java:16)
+Caused by: jakarta.persistence.PersistenceException: [PersistenceUnit: default] Unable to build Hibernate SessionFactory; nested exception is org.hibernate.tool.schema.spi.SchemaManagementException: Schema-validation: missing column [corelist] in table [streamlit.supplier_master]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:421)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:396)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:352)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1822)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1771)
+	... 16 common frames omitted
+Caused by: org.hibernate.tool.schema.spi.SchemaManagementException: Schema-validation: missing column [corelist] in table [streamlit.supplier_master]
+	at org.hibernate.tool.schema.internal.AbstractSchemaValidator.validateTable(AbstractSchemaValidator.java:145)
+	at org.hibernate.tool.schema.internal.GroupedSchemaValidatorImpl.validateTables(GroupedSchemaValidatorImpl.java:46)
+	at org.hibernate.tool.schema.internal.AbstractSchemaValidator.performValidation(AbstractSchemaValidator.java:97)
+	at org.hibernate.tool.schema.internal.AbstractSchemaValidator.doValidation(AbstractSchemaValidator.java:75)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:295)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$5(SchemaManagementToolCoordinator.java:145)
+	at java.base/java.util.HashMap.forEach(HashMap.java:1421)
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:142)
+	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:37)
+	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:35)
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:295)
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:450)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1507)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:75)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:376)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:409)
+	... 20 common frames omitted
+2025-12-03 11:11:26 [main] INFO  c.a.s.SupplierClassificationApplication - Starting SupplierClassificationApplication using Java 17.0.12 with PID 29668 (C:\ProcureAnalytics\Vithal\supplier-classification-service\target\classes started by Mohan.Nethala in C:\ProcureAnalytics\Vithal\supplier-classification-service)
+2025-12-03 11:11:26 [main] DEBUG c.a.s.SupplierClassificationApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-12-03 11:11:26 [main] INFO  c.a.s.SupplierClassificationApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-03 11:11:28 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-03 11:11:28 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 267 ms. Found 11 JPA repository interfaces.
+2025-12-03 11:11:30 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-03 11:11:30 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-03 11:11:30 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-12-03 11:11:30 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-03 11:11:30 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3359 ms
+2025-12-03 11:11:30 [main] DEBUG o.s.w.f.ServerHttpObservationFilter - Filter 'webMvcObservationFilter' configured for use
+2025-12-03 11:11:30 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-03 11:11:30 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@50fa5938
+2025-12-03 11:11:30 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-03 11:11:30 [main] INFO  o.f.c.i.license.VersionPrinter - Flyway Community Edition 9.22.3 by Redgate
+2025-12-03 11:11:30 [main] INFO  o.f.c.i.license.VersionPrinter - See release notes here: https://rd.gt/416ObMi
+2025-12-03 11:11:30 [main] INFO  o.f.c.i.license.VersionPrinter - 
+2025-12-03 11:11:30 [main] INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:postgresql://localhost:5432/postgres (PostgreSQL 16.10)
+2025-12-03 11:11:30 [main] WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: PostgreSQL 16.10 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2025-12-03 11:11:31 [main] INFO  o.f.core.internal.command.DbValidate - Successfully validated 2 migrations (execution time 00:00.035s)
+2025-12-03 11:11:31 [main] INFO  o.f.core.internal.command.DbMigrate - Current version of schema "public": 1
+2025-12-03 11:11:31 [main] INFO  o.f.core.internal.command.DbMigrate - Schema "public" is up to date. No migration necessary.
+2025-12-03 11:11:31 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-03 11:11:31 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-12-03 11:11:31 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-12-03 11:11:31 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-03 11:11:31 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-03 11:11:33 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-03 11:11:33 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-03 11:11:34 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-03 11:11:36 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 9 mappings in 'requestMappingHandlerMapping'
+2025-12-03 11:11:36 [main] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**, /swagger-ui*/*swagger-initializer.js, /swagger-ui*/**] in 'resourceHandlerMapping'
+2025-12-03 11:11:36 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-12-03 11:11:36 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-12-03 11:11:38 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 3 endpoint(s) beneath base path '/actuator'
+2025-12-03 11:11:38 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-12-03 11:11:38 [main] INFO  c.a.s.SupplierClassificationApplication - Started SupplierClassificationApplication in 12.307 seconds (process running for 13.234)
+2025-12-03 11:11:38 [RMI TCP Connection(10)-127.0.0.1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-03 11:11:38 [RMI TCP Connection(10)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-03 11:11:38 [RMI TCP Connection(10)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
+2025-12-03 11:11:38 [RMI TCP Connection(10)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
+2025-12-03 11:11:38 [RMI TCP Connection(10)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - Detected FixedThemeResolver
+2025-12-03 11:11:38 [RMI TCP Connection(10)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@47fc346e
+2025-12-03 11:11:38 [RMI TCP Connection(10)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.support.SessionFlashMapManager@7892045f
+2025-12-03 11:11:38 [RMI TCP Connection(10)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2025-12-03 11:11:38 [RMI TCP Connection(10)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 4 ms
+2025-12-03 11:11:46 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/v1/suppliers/upload", parameters={multipart}
+2025-12-03 11:11:47 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.acceleratedinsight.supplierclassification.controller.SupplierClassificationController#uploadSupplierFile(MultipartFile, ProcessingMode)
+2025-12-03 11:11:47 [http-nio-8080-exec-1] INFO  c.a.s.c.SupplierClassificationController - Received file upload: suppliers.xlsx with mode: MANUAL
+2025-12-03 11:11:48 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - 4 suppliers found in file suppliers.xlsx for batch BATCH-1764740507101-fe33b5f4
+2025-12-03 11:11:49 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - Audit rows saved for batch BATCH-1764740507101-fe33b5f4
+2025-12-03 11:11:49 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - Supplier_input rows saved for batch BATCH-1764740507101-fe33b5f4
+2025-12-03 11:11:49 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - Starting Google enrichment for batch BATCH-1764740507101-fe33b5f4
+2025-12-03 11:11:49 [http-nio-8080-exec-1] INFO  c.a.s.s.SupplierProcessingOrchestrator - Orchestrator: Starting Step1 enrichment for batch BATCH-1764740507101-fe33b5f4
+2025-12-03 11:11:49 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=1St+Ayd&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 11:11:49 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 11:11:50 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 11:11:50 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 11:11:53 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=24Hr+Safety&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 11:11:53 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 11:11:53 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 11:11:53 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 11:11:56 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=3M+Company&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 11:11:56 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 11:11:56 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 11:11:56 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 11:11:58 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=48Forty&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 11:11:58 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 11:11:59 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 11:11:59 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 11:12:01 [http-nio-8080-exec-1] INFO  c.a.s.s.SupplierProcessingOrchestrator - Google enrichment completed for batch BATCH-1764740507101-fe33b5f4
+2025-12-03 11:12:01 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - Google enrichment successfully completed for batch BATCH-1764740507101-fe33b5f4
+2025-12-03 11:12:01 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - Enrichment completed for batch BATCH-1764740507101-fe33b5f4
+2025-12-03 11:12:01 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-12-03 11:12:01 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [BatchInitiationResponse(batchId=BATCH-1764740507101-fe33b5f4, success=true, message=File uploaded an (truncated)...]
+2025-12-03 11:12:01 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-12-03 11:12:10 [http-nio-8080-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/v1/suppliers/database/matching?batchId=BATCH-1764740507101-fe33b5f4", parameters={masked}
+2025-12-03 11:12:10 [http-nio-8080-exec-3] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.acceleratedinsight.supplierclassification.controller.SupplierClassificationController#databaseMatching(String)
+2025-12-03 11:12:10 [http-nio-8080-exec-3] INFO  c.a.s.c.SupplierClassificationController - Database Matching called for batch BATCH-1764740507101-fe33b5f4
+2025-12-03 11:12:10 [http-nio-8080-exec-3] INFO  c.a.s.s.SupplierProcessingOrchestrator - Database Matching requested for batch BATCH-1764740507101-fe33b5f4
+2025-12-03 11:12:10 [http-nio-8080-exec-3] INFO  c.a.s.s.DatabaseMatchingService - Database Matching started for batch BATCH-1764740507101-fe33b5f4
+2025-12-03 11:12:17 [http-nio-8080-exec-3] INFO  c.a.s.s.DatabaseMatchingService - Reference suppliers loaded: 129206, URL keys: 67788, Name keys: 86175
+2025-12-03 11:12:20 [http-nio-8080-exec-3] INFO  c.a.s.s.DatabaseMatchingService - Saved 4 match_result rows for batch BATCH-1764740507101-fe33b5f4 (matched=2, noMatch=2)
+2025-12-03 11:12:20 [http-nio-8080-exec-3] INFO  c.a.s.s.DatabaseMatchingService - Saved 2 enriched_ref_profile rows for batch BATCH-1764740507101-fe33b5f4
+2025-12-03 11:12:20 [http-nio-8080-exec-3] INFO  c.a.s.s.DatabaseMatchingService - Database Matching complete for batch BATCH-1764740507101-fe33b5f4
+2025-12-03 11:12:21 [http-nio-8080-exec-3] INFO  c.a.s.s.SupplierProcessingOrchestrator - Database matching summary for batch BATCH-1764740507101-fe33b5f4 -> Database Matching Completed. total=4, matched=2, noMatch=2, enrichedProfiles=2
+2025-12-03 11:12:21 [http-nio-8080-exec-3] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-12-03 11:12:21 [http-nio-8080-exec-3] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [BatchInitiationResponse(batchId=BATCH-1764740507101-fe33b5f4, success=true, message=Database Matchin (truncated)...]
+2025-12-03 11:12:21 [http-nio-8080-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-12-03 11:12:27 [http-nio-8080-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/v1/suppliers/classification?batchId=BATCH-1764740507101-fe33b5f4", parameters={masked}
+2025-12-03 11:12:27 [http-nio-8080-exec-4] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.acceleratedinsight.supplierclassification.controller.SupplierClassificationController#runStep3(String)
+2025-12-03 11:12:27 [http-nio-8080-exec-4] INFO  c.a.s.c.SupplierClassificationController - Received request to run Step-3 classification for batch: BATCH-1764740507101-fe33b5f4
+2025-12-03 11:12:27 [http-nio-8080-exec-4] INFO  c.a.s.s.SupplierClassificationService - Step 3: Starting Supplier Classification for batch BATCH-1764740507101-fe33b5f4
+2025-12-03 11:12:27 [http-nio-8080-exec-4] DEBUG o.s.web.client.RestTemplate - HTTP POST https://api.openai.com/v1/chat/completions
+2025-12-03 11:12:27 [http-nio-8080-exec-4] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 11:12:27 [http-nio-8080-exec-4] DEBUG o.s.web.client.RestTemplate - Writing [{
+  "model": "gpt-4o-mini",
+  "messages": [{"role": "system", "content": "Follow the format exactly."}, {"role":"user","content": "You are an AI expert in business classification.\n\nTASK 1: Return a business classification in EXACTLY 2 to 3 words, ending with the word \"Supplier\". No leading descriptors or vague terms.\nTASK 2: Identify up to 5 real-world products/services (max 2 words each).\nTASK 3: Write a one-sentence summary of what this supplier does. Be specific, and avoid vague or filler phrases.\n\nSTRICT FORMAT:\n[Classification] | [Brief description.]\nKey Offerings: [Item1, Item2, Item3, Item4, Item5]\nNote: [Explanation]\n\nSupplier: 3M Company\nGoogle Search Results:\n3M Science. Applied to Life. 3M United States — Making your brand, people, and facility shine. No matter where your company shows up, or where its work gets done, 3M solutions are here to make a.. The 3M Company (originally the Minnesota Mining and Manufacturing Company) is an American multinational conglomerate operating in the fields of industry, worker.\n3M - Wikipedia — The 3M Company (originally the Minnesota Mining and Manufacturing Company) is an American multinational conglomerate operating in the fields of industry, worker.. The 3M Company (originally the Minnesota Mining and Manufacturing Company) is an American multinational conglomerate operating in the fields of industry, worker.\nAll 3M Products 3M United States — Our Company. About 3M  3M Careers  Investor Relations  Customers and Suppliers  Sustainability  People and Community  Ethics & Compliance. News. News.. The 3M Company (originally the Minnesota Mining and Manufacturing Company) is an American multinational conglomerate operating in the fields of industry, worker.\n"}],
+  "temperature": 0
+}
+] as "application/json"
+2025-12-03 11:12:30 [http-nio-8080-exec-4] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 11:12:30 [http-nio-8080-exec-4] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json"
+2025-12-03 11:12:30 [http-nio-8080-exec-4] DEBUG o.s.web.client.RestTemplate - HTTP POST https://api.openai.com/v1/chat/completions
+2025-12-03 11:12:30 [http-nio-8080-exec-4] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 11:12:30 [http-nio-8080-exec-4] DEBUG o.s.web.client.RestTemplate - Writing [{
+  "model": "gpt-4o-mini",
+  "messages": [{"role": "system", "content": "Follow the format exactly."}, {"role":"user","content": "You are an AI expert in business classification.\n\nTASK 1: Return a business classification in EXACTLY 2 to 3 words, ending with the word \"Supplier\". No leading descriptors or vague terms.\nTASK 2: Identify up to 5 real-world products/services (max 2 words each).\nTASK 3: Write a one-sentence summary of what this supplier does. Be specific, and avoid vague or filler phrases.\n\nSTRICT FORMAT:\n[Classification] | [Brief description.]\nKey Offerings: [Item1, Item2, Item3, Item4, Item5]\nNote: [Explanation]\n\nSupplier: 48Forty\nGoogle Search Results:\n48forty - National Pallet Company - Pallet Management Made Simple — 48forty is North America's trusted pallet manufacturer, offering new, recycled, and custom pallets with fast delivery throughout the nation.\nCompanies 48forty Solutions - Summit Partners — 48forty Solutions is a leading national provider of recycled wood pallets and related total pallet management services operating across the United States and.\nCompany 48forty — 48forty is the largest pallet management services company in North America, with a national network of over 251 facilities.\n"}],
+  "temperature": 0
+}
+] as "application/json"
+2025-12-03 11:12:32 [http-nio-8080-exec-4] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 11:12:32 [http-nio-8080-exec-4] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json"
+2025-12-03 11:12:33 [http-nio-8080-exec-4] INFO  c.a.s.s.SupplierClassificationService - Step 3 complete: 2 rows saved into supplier_classification
+2025-12-03 11:12:33 [http-nio-8080-exec-4] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'text/plain', given [*/*] and supported [text/plain, */*, application/json, application/*+json]
+2025-12-03 11:12:33 [http-nio-8080-exec-4] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing ["Step-3 classification completed successfully for batch: BATCH-1764740507101-fe33b5f4"]
+2025-12-03 11:12:33 [http-nio-8080-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-12-03 11:18:11 [RMI TCP Connection(17)-127.0.0.1] INFO  o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2025-12-03 11:18:12 [RMI TCP Connection(17)-127.0.0.1] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-03 11:18:12 [RMI TCP Connection(17)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-03 11:18:12 [RMI TCP Connection(17)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-12-03 11:18:36 [main] INFO  c.a.s.SupplierClassificationApplication - Starting SupplierClassificationApplication using Java 17.0.12 with PID 12232 (C:\ProcureAnalytics\Vithal\supplier-classification-service\target\classes started by Mohan.Nethala in C:\ProcureAnalytics\Vithal\supplier-classification-service)
+2025-12-03 11:18:36 [main] DEBUG c.a.s.SupplierClassificationApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-12-03 11:18:36 [main] INFO  c.a.s.SupplierClassificationApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-03 11:18:37 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-03 11:18:38 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 318 ms. Found 11 JPA repository interfaces.
+2025-12-03 11:18:39 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-03 11:18:39 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-03 11:18:39 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-12-03 11:18:39 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-03 11:18:39 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3155 ms
+2025-12-03 11:18:39 [main] DEBUG o.s.w.f.ServerHttpObservationFilter - Filter 'webMvcObservationFilter' configured for use
+2025-12-03 11:18:39 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-03 11:18:40 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@3ad2883a
+2025-12-03 11:18:40 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-03 11:18:40 [main] INFO  o.f.c.i.license.VersionPrinter - Flyway Community Edition 9.22.3 by Redgate
+2025-12-03 11:18:40 [main] INFO  o.f.c.i.license.VersionPrinter - See release notes here: https://rd.gt/416ObMi
+2025-12-03 11:18:40 [main] INFO  o.f.c.i.license.VersionPrinter - 
+2025-12-03 11:18:40 [main] INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:postgresql://localhost:5432/postgres (PostgreSQL 16.10)
+2025-12-03 11:18:40 [main] WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: PostgreSQL 16.10 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2025-12-03 11:18:40 [main] INFO  o.f.core.internal.command.DbValidate - Successfully validated 2 migrations (execution time 00:00.033s)
+2025-12-03 11:18:40 [main] INFO  o.f.core.internal.command.DbMigrate - Current version of schema "public": 1
+2025-12-03 11:18:40 [main] INFO  o.f.core.internal.command.DbMigrate - Schema "public" is up to date. No migration necessary.
+2025-12-03 11:18:40 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-03 11:18:40 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-12-03 11:18:40 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-12-03 11:18:41 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-03 11:18:41 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-03 11:18:43 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-03 11:18:43 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-03 11:18:44 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-03 11:18:47 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 9 mappings in 'requestMappingHandlerMapping'
+2025-12-03 11:18:47 [main] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**, /swagger-ui*/*swagger-initializer.js, /swagger-ui*/**] in 'resourceHandlerMapping'
+2025-12-03 11:18:47 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-12-03 11:18:47 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-12-03 11:18:48 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 3 endpoint(s) beneath base path '/actuator'
+2025-12-03 11:18:48 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-12-03 11:18:48 [main] INFO  c.a.s.SupplierClassificationApplication - Started SupplierClassificationApplication in 13.478 seconds (process running for 14.413)
+2025-12-03 11:18:49 [RMI TCP Connection(9)-127.0.0.1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-03 11:18:49 [RMI TCP Connection(9)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-03 11:18:49 [RMI TCP Connection(9)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
+2025-12-03 11:18:49 [RMI TCP Connection(9)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
+2025-12-03 11:18:49 [RMI TCP Connection(9)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - Detected FixedThemeResolver
+2025-12-03 11:18:49 [RMI TCP Connection(9)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@5e8372b8
+2025-12-03 11:18:49 [RMI TCP Connection(9)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.support.SessionFlashMapManager@6fd33f5a
+2025-12-03 11:18:49 [RMI TCP Connection(9)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2025-12-03 11:18:49 [RMI TCP Connection(9)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2025-12-03 11:19:16 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/v1/suppliers/upload", parameters={multipart}
+2025-12-03 11:19:16 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.acceleratedinsight.supplierclassification.controller.SupplierClassificationController#uploadSupplierFile(MultipartFile, ProcessingMode)
+2025-12-03 11:19:16 [http-nio-8080-exec-1] INFO  c.a.s.c.SupplierClassificationController - Received file upload: suppliers.xlsx with mode: MANUAL
+2025-12-03 11:19:18 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - 4 suppliers found in file suppliers.xlsx for batch BATCH-1764740956988-be0b7123
+2025-12-03 11:19:18 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - Audit rows saved for batch BATCH-1764740956988-be0b7123
+2025-12-03 11:19:18 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - Supplier_input rows saved for batch BATCH-1764740956988-be0b7123
+2025-12-03 11:19:18 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - Starting Google enrichment for batch BATCH-1764740956988-be0b7123
+2025-12-03 11:19:18 [http-nio-8080-exec-1] INFO  c.a.s.s.SupplierProcessingOrchestrator - Orchestrator: Starting Step1 enrichment for batch BATCH-1764740956988-be0b7123
+2025-12-03 11:19:19 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=1St+Ayd&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 11:19:19 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 11:19:20 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 11:19:20 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 11:19:23 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=24Hr+Safety&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 11:19:23 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 11:19:23 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 11:19:23 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 11:19:26 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=3M+Company&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 11:19:26 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 11:19:26 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 11:19:26 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 11:19:28 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=48Forty&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 11:19:29 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 11:19:29 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 11:19:29 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 11:19:31 [http-nio-8080-exec-1] INFO  c.a.s.s.SupplierProcessingOrchestrator - Google enrichment completed for batch BATCH-1764740956988-be0b7123
+2025-12-03 11:19:31 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - Google enrichment successfully completed for batch BATCH-1764740956988-be0b7123
+2025-12-03 11:19:31 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - Enrichment completed for batch BATCH-1764740956988-be0b7123
+2025-12-03 11:19:31 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-12-03 11:19:31 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [BatchInitiationResponse(batchId=BATCH-1764740956988-be0b7123, success=true, message=File uploaded an (truncated)...]
+2025-12-03 11:19:31 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-12-03 11:19:39 [http-nio-8080-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/v1/suppliers/database/matching?batchId=BATCH-1764740956988-be0b7123", parameters={masked}
+2025-12-03 11:19:39 [http-nio-8080-exec-3] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.acceleratedinsight.supplierclassification.controller.SupplierClassificationController#databaseMatching(String)
+2025-12-03 11:19:39 [http-nio-8080-exec-3] INFO  c.a.s.c.SupplierClassificationController - Database Matching called for batch BATCH-1764740956988-be0b7123
+2025-12-03 11:19:39 [http-nio-8080-exec-3] INFO  c.a.s.s.SupplierProcessingOrchestrator - Database Matching requested for batch BATCH-1764740956988-be0b7123
+2025-12-03 11:19:39 [http-nio-8080-exec-3] INFO  c.a.s.s.DatabaseMatchingService - Database Matching started for batch BATCH-1764740956988-be0b7123
+2025-12-03 11:19:46 [http-nio-8080-exec-3] INFO  c.a.s.s.DatabaseMatchingService - Reference suppliers loaded: 129206, URL keys: 67788, Name keys: 86175
+2025-12-03 11:19:48 [http-nio-8080-exec-3] INFO  c.a.s.s.DatabaseMatchingService - Saved 4 match_result rows for batch BATCH-1764740956988-be0b7123 (matched=3, noMatch=1)
+2025-12-03 11:19:49 [http-nio-8080-exec-3] INFO  c.a.s.s.DatabaseMatchingService - Saved 3 enriched_ref_profile rows for batch BATCH-1764740956988-be0b7123
+2025-12-03 11:19:49 [http-nio-8080-exec-3] INFO  c.a.s.s.DatabaseMatchingService - Database Matching complete for batch BATCH-1764740956988-be0b7123
+2025-12-03 11:19:50 [http-nio-8080-exec-3] INFO  c.a.s.s.SupplierProcessingOrchestrator - Database matching summary for batch BATCH-1764740956988-be0b7123 -> Database Matching Completed. total=4, matched=3, noMatch=1, enrichedProfiles=3
+2025-12-03 11:19:50 [http-nio-8080-exec-3] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-12-03 11:19:50 [http-nio-8080-exec-3] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [BatchInitiationResponse(batchId=BATCH-1764740956988-be0b7123, success=true, message=Database Matchin (truncated)...]
+2025-12-03 11:19:50 [http-nio-8080-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-12-03 11:20:07 [http-nio-8080-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/v1/suppliers/classification?batchId=BATCH-1764740956988-be0b7123", parameters={masked}
+2025-12-03 11:20:07 [http-nio-8080-exec-4] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.acceleratedinsight.supplierclassification.controller.SupplierClassificationController#runStep3(String)
+2025-12-03 11:20:07 [http-nio-8080-exec-4] INFO  c.a.s.c.SupplierClassificationController - Received request to run Step-3 classification for batch: BATCH-1764740956988-be0b7123
+2025-12-03 11:20:07 [http-nio-8080-exec-4] INFO  c.a.s.s.SupplierClassificationService - Step 3: Starting Supplier Classification for batch BATCH-1764740956988-be0b7123
+2025-12-03 11:20:08 [http-nio-8080-exec-4] DEBUG o.s.web.client.RestTemplate - HTTP POST https://api.openai.com/v1/chat/completions
+2025-12-03 11:20:08 [http-nio-8080-exec-4] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 11:20:08 [http-nio-8080-exec-4] DEBUG o.s.web.client.RestTemplate - Writing [{
+  "model": "gpt-4o-mini",
+  "messages": [{"role": "system", "content": "Follow the format exactly."}, {"role":"user","content": "You are an AI expert in business classification.\n\nTASK 1: Return a business classification in EXACTLY 2 to 3 words, ending with the word \"Supplier\". No leading descriptors or vague terms.\nTASK 2: Identify up to 5 real-world products/services (max 2 words each).\nTASK 3: Write a one-sentence summary of what this supplier does. Be specific, and avoid vague or filler phrases.\n\nSTRICT FORMAT:\n[Classification] | [Brief description.]\nKey Offerings: [Item1, Item2, Item3, Item4, Item5]\nNote: [Explanation]\n\nSupplier: 3M Company\nGoogle Search Results:\n3M Science. Applied to Life. 3M United States — Making your brand, people, and facility shine. No matter where your company shows up, or where its work gets done, 3M solutions are here to make a.. The 3M Company (originally the Minnesota Mining and Manufacturing Company) is an American multinational conglomerate operating in the fields of industry, worker.\n3M - Wikipedia — The 3M Company (originally the Minnesota Mining and Manufacturing Company) is an American multinational conglomerate operating in the fields of industry, worker.. The 3M Company (originally the Minnesota Mining and Manufacturing Company) is an American multinational conglomerate operating in the fields of industry, worker.\nAll 3M Products 3M United States — Our Company. About 3M  3M Careers  Investor Relations  Customers and Suppliers  Sustainability  People and Community  Ethics & Compliance. News. News.. The 3M Company (originally the Minnesota Mining and Manufacturing Company) is an American multinational conglomerate operating in the fields of industry, worker.\n"}],
+  "temperature": 0
+}
+] as "application/json"
+2025-12-03 11:20:10 [http-nio-8080-exec-4] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 11:20:10 [http-nio-8080-exec-4] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json"
+2025-12-03 11:20:10 [http-nio-8080-exec-4] INFO  c.a.s.s.SupplierClassificationService - Step 3 complete: 1 rows saved into supplier_classification
+2025-12-03 11:20:10 [http-nio-8080-exec-4] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'text/plain', given [*/*] and supported [text/plain, */*, application/json, application/*+json]
+2025-12-03 11:20:10 [http-nio-8080-exec-4] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing ["Step-3 classification completed successfully for batch: BATCH-1764740956988-be0b7123"]
+2025-12-03 11:20:10 [http-nio-8080-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-12-03 11:25:31 [http-nio-8080-exec-7] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/v1/suppliers/upload", parameters={multipart}
+2025-12-03 11:25:31 [http-nio-8080-exec-7] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.acceleratedinsight.supplierclassification.controller.SupplierClassificationController#uploadSupplierFile(MultipartFile, ProcessingMode)
+2025-12-03 11:25:31 [http-nio-8080-exec-7] INFO  c.a.s.c.SupplierClassificationController - Received file upload: suppliers.xlsx with mode: MANUAL
+2025-12-03 11:25:31 [http-nio-8080-exec-7] INFO  c.a.s.service.FileUploadService - 5 suppliers found in file suppliers.xlsx for batch BATCH-1764741331776-fa118c22
+2025-12-03 11:25:31 [http-nio-8080-exec-7] INFO  c.a.s.service.FileUploadService - Audit rows saved for batch BATCH-1764741331776-fa118c22
+2025-12-03 11:25:31 [http-nio-8080-exec-7] INFO  c.a.s.service.FileUploadService - Supplier_input rows saved for batch BATCH-1764741331776-fa118c22
+2025-12-03 11:25:31 [http-nio-8080-exec-7] INFO  c.a.s.service.FileUploadService - Starting Google enrichment for batch BATCH-1764741331776-fa118c22
+2025-12-03 11:25:31 [http-nio-8080-exec-7] INFO  c.a.s.s.SupplierProcessingOrchestrator - Orchestrator: Starting Step1 enrichment for batch BATCH-1764741331776-fa118c22
+2025-12-03 11:25:31 [http-nio-8080-exec-7] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=AC+Lighting+%2526+Electrical+Supplies&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 11:25:31 [http-nio-8080-exec-7] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 11:25:32 [http-nio-8080-exec-7] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 11:25:32 [http-nio-8080-exec-7] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 11:25:34 [http-nio-8080-exec-7] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=Accent+Wire+Tie&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 11:25:34 [http-nio-8080-exec-7] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 11:25:35 [http-nio-8080-exec-7] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 11:25:35 [http-nio-8080-exec-7] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 11:25:37 [http-nio-8080-exec-7] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=Accurate+Box&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 11:25:37 [http-nio-8080-exec-7] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 11:25:38 [http-nio-8080-exec-7] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 11:25:38 [http-nio-8080-exec-7] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 11:25:40 [http-nio-8080-exec-7] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=Ace+Hardware&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 11:25:40 [http-nio-8080-exec-7] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 11:25:41 [http-nio-8080-exec-7] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 11:25:41 [http-nio-8080-exec-7] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 11:25:43 [http-nio-8080-exec-7] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=Acme+Corrugated+Box&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 11:25:43 [http-nio-8080-exec-7] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 11:25:44 [http-nio-8080-exec-7] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 11:25:44 [http-nio-8080-exec-7] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 11:25:46 [http-nio-8080-exec-7] INFO  c.a.s.s.SupplierProcessingOrchestrator - Google enrichment completed for batch BATCH-1764741331776-fa118c22
+2025-12-03 11:25:46 [http-nio-8080-exec-7] INFO  c.a.s.service.FileUploadService - Google enrichment successfully completed for batch BATCH-1764741331776-fa118c22
+2025-12-03 11:25:46 [http-nio-8080-exec-7] INFO  c.a.s.service.FileUploadService - Enrichment completed for batch BATCH-1764741331776-fa118c22
+2025-12-03 11:25:46 [http-nio-8080-exec-7] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-12-03 11:25:46 [http-nio-8080-exec-7] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [BatchInitiationResponse(batchId=BATCH-1764741331776-fa118c22, success=true, message=File uploaded an (truncated)...]
+2025-12-03 11:25:46 [http-nio-8080-exec-7] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-12-03 11:26:45 [http-nio-8080-exec-8] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/v1/suppliers/database/matching?batchId=BATCH-1764741331776-fa118c22", parameters={masked}
+2025-12-03 11:26:45 [http-nio-8080-exec-8] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.acceleratedinsight.supplierclassification.controller.SupplierClassificationController#databaseMatching(String)
+2025-12-03 11:26:45 [http-nio-8080-exec-8] INFO  c.a.s.c.SupplierClassificationController - Database Matching called for batch BATCH-1764741331776-fa118c22
+2025-12-03 11:26:45 [http-nio-8080-exec-8] INFO  c.a.s.s.SupplierProcessingOrchestrator - Database Matching requested for batch BATCH-1764741331776-fa118c22
+2025-12-03 11:26:45 [http-nio-8080-exec-8] INFO  c.a.s.s.DatabaseMatchingService - Database Matching started for batch BATCH-1764741331776-fa118c22
+2025-12-03 11:26:51 [http-nio-8080-exec-8] INFO  c.a.s.s.DatabaseMatchingService - Reference suppliers loaded: 129206, URL keys: 67788, Name keys: 86175
+2025-12-03 11:26:54 [http-nio-8080-exec-8] INFO  c.a.s.s.DatabaseMatchingService - Saved 5 match_result rows for batch BATCH-1764741331776-fa118c22 (matched=5, noMatch=0)
+2025-12-03 11:26:54 [http-nio-8080-exec-8] INFO  c.a.s.s.DatabaseMatchingService - Saved 5 enriched_ref_profile rows for batch BATCH-1764741331776-fa118c22
+2025-12-03 11:26:55 [http-nio-8080-exec-8] INFO  c.a.s.s.DatabaseMatchingService - Database Matching complete for batch BATCH-1764741331776-fa118c22
+2025-12-03 11:26:55 [http-nio-8080-exec-8] INFO  c.a.s.s.SupplierProcessingOrchestrator - Database matching summary for batch BATCH-1764741331776-fa118c22 -> Database Matching Completed. total=5, matched=5, noMatch=0, enrichedProfiles=5
+2025-12-03 11:26:55 [http-nio-8080-exec-8] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-12-03 11:26:55 [http-nio-8080-exec-8] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [BatchInitiationResponse(batchId=BATCH-1764741331776-fa118c22, success=true, message=Database Matchin (truncated)...]
+2025-12-03 11:26:55 [http-nio-8080-exec-8] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-12-03 11:50:08 [RMI TCP Connection(42)-127.0.0.1] INFO  o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2025-12-03 11:50:08 [RMI TCP Connection(42)-127.0.0.1] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-03 11:50:08 [RMI TCP Connection(42)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-03 11:50:08 [RMI TCP Connection(42)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-12-03 11:52:03 [main] INFO  c.a.s.SupplierClassificationApplication - Starting SupplierClassificationApplication using Java 17.0.12 with PID 7280 (C:\ProcureAnalytics\Vithal\supplier-classification-service\target\classes started by Mohan.Nethala in C:\ProcureAnalytics\Vithal\supplier-classification-service)
+2025-12-03 11:52:03 [main] DEBUG c.a.s.SupplierClassificationApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-12-03 11:52:03 [main] INFO  c.a.s.SupplierClassificationApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-03 11:52:05 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-03 11:52:05 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 291 ms. Found 11 JPA repository interfaces.
+2025-12-03 11:52:07 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-03 11:52:07 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-03 11:52:07 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-12-03 11:52:07 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-03 11:52:07 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3191 ms
+2025-12-03 11:52:07 [main] DEBUG o.s.w.f.ServerHttpObservationFilter - Filter 'webMvcObservationFilter' configured for use
+2025-12-03 11:52:07 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-03 11:52:07 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@5615f82d
+2025-12-03 11:52:07 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-03 11:52:07 [main] INFO  o.f.c.i.license.VersionPrinter - Flyway Community Edition 9.22.3 by Redgate
+2025-12-03 11:52:07 [main] INFO  o.f.c.i.license.VersionPrinter - See release notes here: https://rd.gt/416ObMi
+2025-12-03 11:52:07 [main] INFO  o.f.c.i.license.VersionPrinter - 
+2025-12-03 11:52:07 [main] INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:postgresql://localhost:5432/postgres (PostgreSQL 16.10)
+2025-12-03 11:52:08 [main] WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: PostgreSQL 16.10 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2025-12-03 11:52:08 [main] INFO  o.f.core.internal.command.DbValidate - Successfully validated 2 migrations (execution time 00:00.034s)
+2025-12-03 11:52:08 [main] INFO  o.f.core.internal.command.DbMigrate - Current version of schema "public": 1
+2025-12-03 11:52:08 [main] INFO  o.f.core.internal.command.DbMigrate - Schema "public" is up to date. No migration necessary.
+2025-12-03 11:52:08 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-03 11:52:08 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-12-03 11:52:08 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-12-03 11:52:08 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-03 11:52:08 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-03 11:52:10 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-03 11:52:10 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-03 11:52:11 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-03 11:52:12 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 9 mappings in 'requestMappingHandlerMapping'
+2025-12-03 11:52:12 [main] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**, /swagger-ui*/*swagger-initializer.js, /swagger-ui*/**] in 'resourceHandlerMapping'
+2025-12-03 11:52:12 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-12-03 11:52:12 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-12-03 11:52:13 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 3 endpoint(s) beneath base path '/actuator'
+2025-12-03 11:52:14 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-12-03 11:52:14 [main] INFO  c.a.s.SupplierClassificationApplication - Started SupplierClassificationApplication in 10.99 seconds (process running for 11.857)
+2025-12-03 11:52:14 [RMI TCP Connection(9)-127.0.0.1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-03 11:52:14 [RMI TCP Connection(9)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-03 11:52:14 [RMI TCP Connection(9)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
+2025-12-03 11:52:14 [RMI TCP Connection(9)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
+2025-12-03 11:52:14 [RMI TCP Connection(9)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - Detected FixedThemeResolver
+2025-12-03 11:52:14 [RMI TCP Connection(9)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@2e239394
+2025-12-03 11:52:14 [RMI TCP Connection(9)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.support.SessionFlashMapManager@60291e59
+2025-12-03 11:52:14 [RMI TCP Connection(9)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2025-12-03 11:52:14 [RMI TCP Connection(9)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2025-12-03 11:52:25 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/v1/suppliers/upload", parameters={multipart}
+2025-12-03 11:52:25 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.acceleratedinsight.supplierclassification.controller.SupplierClassificationController#uploadSupplierFile(MultipartFile, ProcessingMode)
+2025-12-03 11:52:25 [http-nio-8080-exec-1] INFO  c.a.s.c.SupplierClassificationController - Received file upload: suppliers.xlsx with mode: MANUAL
+2025-12-03 11:52:27 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - 5 suppliers found in file suppliers.xlsx for batch BATCH-1764742945785-433a6bf4
+2025-12-03 11:52:27 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - Audit rows saved for batch BATCH-1764742945785-433a6bf4
+2025-12-03 11:52:27 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - Supplier_input rows saved for batch BATCH-1764742945785-433a6bf4
+2025-12-03 11:52:27 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - Starting Google enrichment for batch BATCH-1764742945785-433a6bf4
+2025-12-03 11:52:27 [http-nio-8080-exec-1] INFO  c.a.s.s.SupplierProcessingOrchestrator - Orchestrator: Starting Step1 enrichment for batch BATCH-1764742945785-433a6bf4
+2025-12-03 11:52:28 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=AC+Lighting+%2526+Electrical+Supplies&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 11:52:28 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 11:52:29 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 11:52:29 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 11:52:31 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=Accent+Wire+Tie&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 11:52:31 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 11:52:32 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 11:52:32 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 11:52:35 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=Accurate+Box&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 11:52:35 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 11:52:35 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 11:52:35 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 11:52:37 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=Ace+Hardware&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 11:52:37 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 11:52:38 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 11:52:38 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 11:52:40 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=Acme+Corrugated+Box&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 11:52:40 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 11:52:41 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 11:52:41 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 11:52:43 [http-nio-8080-exec-1] INFO  c.a.s.s.SupplierProcessingOrchestrator - Google enrichment completed for batch BATCH-1764742945785-433a6bf4
+2025-12-03 11:52:43 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - Google enrichment successfully completed for batch BATCH-1764742945785-433a6bf4
+2025-12-03 11:52:43 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - Enrichment completed for batch BATCH-1764742945785-433a6bf4
+2025-12-03 11:52:43 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-12-03 11:52:43 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [BatchInitiationResponse(batchId=BATCH-1764742945785-433a6bf4, success=true, message=File uploaded an (truncated)...]
+2025-12-03 11:52:43 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-12-03 11:54:24 [http-nio-8080-exec-5] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/v1/suppliers/upload", parameters={multipart}
+2025-12-03 11:54:24 [http-nio-8080-exec-5] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.acceleratedinsight.supplierclassification.controller.SupplierClassificationController#uploadSupplierFile(MultipartFile, ProcessingMode)
+2025-12-03 11:54:24 [http-nio-8080-exec-5] INFO  c.a.s.c.SupplierClassificationController - Received file upload: suppliers.xlsx with mode: MANUAL
+2025-12-03 11:54:24 [http-nio-8080-exec-5] INFO  c.a.s.service.FileUploadService - 4 suppliers found in file suppliers.xlsx for batch BATCH-1764743064542-495e6b32
+2025-12-03 11:54:24 [http-nio-8080-exec-5] INFO  c.a.s.service.FileUploadService - Audit rows saved for batch BATCH-1764743064542-495e6b32
+2025-12-03 11:54:24 [http-nio-8080-exec-5] INFO  c.a.s.service.FileUploadService - Supplier_input rows saved for batch BATCH-1764743064542-495e6b32
+2025-12-03 11:54:24 [http-nio-8080-exec-5] INFO  c.a.s.service.FileUploadService - Starting Google enrichment for batch BATCH-1764743064542-495e6b32
+2025-12-03 11:54:24 [http-nio-8080-exec-5] INFO  c.a.s.s.SupplierProcessingOrchestrator - Orchestrator: Starting Step1 enrichment for batch BATCH-1764743064542-495e6b32
+2025-12-03 11:54:24 [http-nio-8080-exec-5] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=Accent+Wire+Tie&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 11:54:24 [http-nio-8080-exec-5] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 11:54:25 [http-nio-8080-exec-5] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 11:54:25 [http-nio-8080-exec-5] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 11:54:27 [http-nio-8080-exec-5] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=Accurate+Box&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 11:54:27 [http-nio-8080-exec-5] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 11:54:27 [http-nio-8080-exec-5] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 11:54:27 [http-nio-8080-exec-5] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 11:54:30 [http-nio-8080-exec-5] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=Ace+Hardware&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 11:54:30 [http-nio-8080-exec-5] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 11:54:30 [http-nio-8080-exec-5] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 11:54:30 [http-nio-8080-exec-5] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 11:54:32 [http-nio-8080-exec-5] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=Acme+Corrugated+Box&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 11:54:32 [http-nio-8080-exec-5] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 11:54:32 [http-nio-8080-exec-5] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 11:54:32 [http-nio-8080-exec-5] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 11:54:35 [http-nio-8080-exec-5] INFO  c.a.s.s.SupplierProcessingOrchestrator - Google enrichment completed for batch BATCH-1764743064542-495e6b32
+2025-12-03 11:54:35 [http-nio-8080-exec-5] INFO  c.a.s.service.FileUploadService - Google enrichment successfully completed for batch BATCH-1764743064542-495e6b32
+2025-12-03 11:54:35 [http-nio-8080-exec-5] INFO  c.a.s.service.FileUploadService - Enrichment completed for batch BATCH-1764743064542-495e6b32
+2025-12-03 11:54:35 [http-nio-8080-exec-5] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-12-03 11:54:35 [http-nio-8080-exec-5] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [BatchInitiationResponse(batchId=BATCH-1764743064542-495e6b32, success=true, message=File uploaded an (truncated)...]
+2025-12-03 11:54:35 [http-nio-8080-exec-5] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-12-03 11:55:48 [http-nio-8080-exec-9] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/v1/suppliers/database/matching?batchId=BATCH-1764743064542-495e6b32", parameters={masked}
+2025-12-03 11:55:48 [http-nio-8080-exec-9] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.acceleratedinsight.supplierclassification.controller.SupplierClassificationController#databaseMatching(String)
+2025-12-03 11:55:48 [http-nio-8080-exec-9] INFO  c.a.s.c.SupplierClassificationController - Database Matching called for batch BATCH-1764743064542-495e6b32
+2025-12-03 11:55:48 [http-nio-8080-exec-9] INFO  c.a.s.s.SupplierProcessingOrchestrator - Database Matching requested for batch BATCH-1764743064542-495e6b32
+2025-12-03 11:55:48 [http-nio-8080-exec-9] INFO  c.a.s.s.DatabaseMatchingService - Database Matching started for batch BATCH-1764743064542-495e6b32
+2025-12-03 11:55:55 [http-nio-8080-exec-9] INFO  c.a.s.s.DatabaseMatchingService - Reference suppliers loaded: 129206, URL keys: 67788, Name keys: 86175
+2025-12-03 11:55:57 [http-nio-8080-exec-9] INFO  c.a.s.s.DatabaseMatchingService - Saved 4 match_result rows for batch BATCH-1764743064542-495e6b32 (matched=4, noMatch=0)
+2025-12-03 11:55:58 [http-nio-8080-exec-9] INFO  c.a.s.s.DatabaseMatchingService - Saved 4 enriched_ref_profile rows for batch BATCH-1764743064542-495e6b32
+2025-12-03 11:55:58 [http-nio-8080-exec-9] INFO  c.a.s.s.DatabaseMatchingService - Database Matching complete for batch BATCH-1764743064542-495e6b32
+2025-12-03 11:55:59 [http-nio-8080-exec-9] INFO  c.a.s.s.SupplierProcessingOrchestrator - Database matching summary for batch BATCH-1764743064542-495e6b32 -> Database Matching Completed. total=4, matched=4, noMatch=0, enrichedProfiles=4
+2025-12-03 11:55:59 [http-nio-8080-exec-9] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-12-03 11:55:59 [http-nio-8080-exec-9] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [BatchInitiationResponse(batchId=BATCH-1764743064542-495e6b32, success=true, message=Database Matchin (truncated)...]
+2025-12-03 11:55:59 [http-nio-8080-exec-9] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-12-03 11:56:08 [http-nio-8080-exec-8] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/v1/suppliers/classification?batchId=BATCH-1764743064542-495e6b32", parameters={masked}
+2025-12-03 11:56:08 [http-nio-8080-exec-8] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.acceleratedinsight.supplierclassification.controller.SupplierClassificationController#runStep3(String)
+2025-12-03 11:56:08 [http-nio-8080-exec-8] INFO  c.a.s.c.SupplierClassificationController - Received request to run Step-3 classification for batch: BATCH-1764743064542-495e6b32
+2025-12-03 11:56:08 [http-nio-8080-exec-8] INFO  c.a.s.s.SupplierClassificationService - Step 3: Starting Supplier Classification for batch BATCH-1764743064542-495e6b32
+2025-12-03 11:56:08 [http-nio-8080-exec-8] INFO  c.a.s.s.SupplierClassificationService - No unmatched records for batch BATCH-1764743064542-495e6b32
+2025-12-03 11:56:08 [http-nio-8080-exec-8] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'text/plain', given [*/*] and supported [text/plain, */*, application/json, application/*+json]
+2025-12-03 11:56:08 [http-nio-8080-exec-8] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing ["Step-3 classification completed successfully for batch: BATCH-1764743064542-495e6b32"]
+2025-12-03 11:56:08 [http-nio-8080-exec-8] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-12-03 11:57:13 [RMI TCP Connection(14)-127.0.0.1] INFO  o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2025-12-03 11:57:13 [RMI TCP Connection(14)-127.0.0.1] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-03 11:57:13 [RMI TCP Connection(14)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-03 11:57:13 [RMI TCP Connection(14)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-12-03 12:10:25 [main] INFO  c.a.s.SupplierClassificationApplication - Starting SupplierClassificationApplication using Java 17.0.12 with PID 22952 (C:\ProcureAnalytics\Vithal\supplier-classification-service\target\classes started by Mohan.Nethala in C:\ProcureAnalytics\Vithal\supplier-classification-service)
+2025-12-03 12:10:25 [main] DEBUG c.a.s.SupplierClassificationApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-12-03 12:10:25 [main] INFO  c.a.s.SupplierClassificationApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-03 12:10:28 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-03 12:10:28 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 501 ms. Found 11 JPA repository interfaces.
+2025-12-03 12:10:30 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-03 12:10:30 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-03 12:10:30 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-12-03 12:10:30 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-03 12:10:30 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 5241 ms
+2025-12-03 12:10:31 [main] DEBUG o.s.w.f.ServerHttpObservationFilter - Filter 'webMvcObservationFilter' configured for use
+2025-12-03 12:10:31 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-03 12:10:31 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@1e482ecd
+2025-12-03 12:10:31 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-03 12:10:31 [main] INFO  o.f.c.i.license.VersionPrinter - Flyway Community Edition 9.22.3 by Redgate
+2025-12-03 12:10:31 [main] INFO  o.f.c.i.license.VersionPrinter - See release notes here: https://rd.gt/416ObMi
+2025-12-03 12:10:31 [main] INFO  o.f.c.i.license.VersionPrinter - 
+2025-12-03 12:10:32 [main] INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:postgresql://localhost:5432/postgres (PostgreSQL 16.10)
+2025-12-03 12:10:32 [main] WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: PostgreSQL 16.10 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2025-12-03 12:10:32 [main] INFO  o.f.core.internal.command.DbValidate - Successfully validated 2 migrations (execution time 00:00.048s)
+2025-12-03 12:10:32 [main] INFO  o.f.core.internal.command.DbMigrate - Current version of schema "public": 1
+2025-12-03 12:10:32 [main] INFO  o.f.core.internal.command.DbMigrate - Schema "public" is up to date. No migration necessary.
+2025-12-03 12:10:32 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-03 12:10:32 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-12-03 12:10:32 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-12-03 12:10:33 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-03 12:10:33 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-03 12:10:36 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-03 12:10:36 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-03 12:10:37 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-03 12:10:40 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 9 mappings in 'requestMappingHandlerMapping'
+2025-12-03 12:10:40 [main] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**, /swagger-ui*/*swagger-initializer.js, /swagger-ui*/**] in 'resourceHandlerMapping'
+2025-12-03 12:10:40 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-12-03 12:10:40 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-12-03 12:10:42 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 3 endpoint(s) beneath base path '/actuator'
+2025-12-03 12:10:42 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-12-03 12:10:42 [main] INFO  c.a.s.SupplierClassificationApplication - Started SupplierClassificationApplication in 18.188 seconds (process running for 19.678)
+2025-12-03 12:10:43 [RMI TCP Connection(9)-127.0.0.1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-03 12:10:43 [RMI TCP Connection(9)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-03 12:10:43 [RMI TCP Connection(9)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
+2025-12-03 12:10:43 [RMI TCP Connection(9)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
+2025-12-03 12:10:43 [RMI TCP Connection(9)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - Detected FixedThemeResolver
+2025-12-03 12:10:43 [RMI TCP Connection(9)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@7b8247bc
+2025-12-03 12:10:43 [RMI TCP Connection(9)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.support.SessionFlashMapManager@5ce3ae71
+2025-12-03 12:10:43 [RMI TCP Connection(9)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2025-12-03 12:10:43 [RMI TCP Connection(9)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 4 ms
+2025-12-03 12:10:48 [http-nio-8080-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/v1/suppliers/upload", parameters={multipart}
+2025-12-03 12:10:48 [http-nio-8080-exec-2] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.acceleratedinsight.supplierclassification.controller.SupplierClassificationController#uploadSupplierFile(MultipartFile, ProcessingMode)
+2025-12-03 12:10:48 [http-nio-8080-exec-2] INFO  c.a.s.c.SupplierClassificationController - Received file upload: suppliers.xlsx with mode: MANUAL
+2025-12-03 12:10:50 [http-nio-8080-exec-2] INFO  c.a.s.service.FileUploadService - 4 suppliers found in file suppliers.xlsx for batch BATCH-1764744048560-2d4b0cd3
+2025-12-03 12:10:51 [http-nio-8080-exec-2] INFO  c.a.s.service.FileUploadService - Audit rows saved for batch BATCH-1764744048560-2d4b0cd3
+2025-12-03 12:10:51 [http-nio-8080-exec-2] INFO  c.a.s.service.FileUploadService - Supplier_input rows saved for batch BATCH-1764744048560-2d4b0cd3
+2025-12-03 12:10:51 [http-nio-8080-exec-2] INFO  c.a.s.service.FileUploadService - Starting Google enrichment for batch BATCH-1764744048560-2d4b0cd3
+2025-12-03 12:10:51 [http-nio-8080-exec-2] INFO  c.a.s.s.SupplierProcessingOrchestrator - Orchestrator: Starting Step1 enrichment for batch BATCH-1764744048560-2d4b0cd3
+2025-12-03 12:10:51 [http-nio-8080-exec-2] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=1St+Ayd&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 12:10:51 [http-nio-8080-exec-2] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 12:10:52 [http-nio-8080-exec-2] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 12:10:52 [http-nio-8080-exec-2] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 12:10:55 [http-nio-8080-exec-2] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=24Hr+Safety&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 12:10:55 [http-nio-8080-exec-2] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 12:10:55 [http-nio-8080-exec-2] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 12:10:55 [http-nio-8080-exec-2] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 12:10:58 [http-nio-8080-exec-2] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=3M+Company&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 12:10:58 [http-nio-8080-exec-2] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 12:10:58 [http-nio-8080-exec-2] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 12:10:58 [http-nio-8080-exec-2] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 12:11:00 [http-nio-8080-exec-2] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=48Forty&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 12:11:00 [http-nio-8080-exec-2] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 12:11:01 [http-nio-8080-exec-2] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 12:11:01 [http-nio-8080-exec-2] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 12:11:03 [http-nio-8080-exec-2] INFO  c.a.s.s.SupplierProcessingOrchestrator - Google enrichment completed for batch BATCH-1764744048560-2d4b0cd3
+2025-12-03 12:11:03 [http-nio-8080-exec-2] INFO  c.a.s.service.FileUploadService - Google enrichment successfully completed for batch BATCH-1764744048560-2d4b0cd3
+2025-12-03 12:11:03 [http-nio-8080-exec-2] INFO  c.a.s.service.FileUploadService - Enrichment completed for batch BATCH-1764744048560-2d4b0cd3
+2025-12-03 12:11:03 [http-nio-8080-exec-2] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-12-03 12:11:03 [http-nio-8080-exec-2] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [BatchInitiationResponse(batchId=BATCH-1764744048560-2d4b0cd3, success=true, message=File uploaded an (truncated)...]
+2025-12-03 12:11:03 [http-nio-8080-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-12-03 12:11:12 [http-nio-8080-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/v1/suppliers/database/matching?batchId=BATCH-1764744048560-2d4b0cd3", parameters={masked}
+2025-12-03 12:11:12 [http-nio-8080-exec-3] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.acceleratedinsight.supplierclassification.controller.SupplierClassificationController#databaseMatching(String)
+2025-12-03 12:11:12 [http-nio-8080-exec-3] INFO  c.a.s.c.SupplierClassificationController - Database Matching called for batch BATCH-1764744048560-2d4b0cd3
+2025-12-03 12:11:12 [http-nio-8080-exec-3] INFO  c.a.s.s.SupplierProcessingOrchestrator - Database Matching requested for batch BATCH-1764744048560-2d4b0cd3
+2025-12-03 12:11:12 [http-nio-8080-exec-3] INFO  c.a.s.s.DatabaseMatchingService - Database Matching started for batch BATCH-1764744048560-2d4b0cd3
+2025-12-03 12:11:20 [http-nio-8080-exec-3] INFO  c.a.s.s.DatabaseMatchingService - Reference suppliers loaded: 129206, URL keys: 67788, Name keys: 86175
+2025-12-03 12:11:23 [http-nio-8080-exec-3] INFO  c.a.s.s.DatabaseMatchingService - Saved 4 match_result rows for batch BATCH-1764744048560-2d4b0cd3 (matched=3, noMatch=1)
+2025-12-03 12:11:23 [http-nio-8080-exec-3] INFO  c.a.s.s.DatabaseMatchingService - Saved 3 enriched_ref_profile rows for batch BATCH-1764744048560-2d4b0cd3
+2025-12-03 12:11:24 [http-nio-8080-exec-3] INFO  c.a.s.s.DatabaseMatchingService - Database Matching complete for batch BATCH-1764744048560-2d4b0cd3
+2025-12-03 12:11:25 [http-nio-8080-exec-3] INFO  c.a.s.s.SupplierProcessingOrchestrator - Database matching summary for batch BATCH-1764744048560-2d4b0cd3 -> Database Matching Completed. total=4, matched=3, noMatch=1, enrichedProfiles=3
+2025-12-03 12:11:25 [http-nio-8080-exec-3] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-12-03 12:11:25 [http-nio-8080-exec-3] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [BatchInitiationResponse(batchId=BATCH-1764744048560-2d4b0cd3, success=true, message=Database Matchin (truncated)...]
+2025-12-03 12:11:25 [http-nio-8080-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-12-03 12:11:29 [http-nio-8080-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/v1/suppliers/classification?batchId=BATCH-1764744048560-2d4b0cd3", parameters={masked}
+2025-12-03 12:11:29 [http-nio-8080-exec-4] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.acceleratedinsight.supplierclassification.controller.SupplierClassificationController#runStep3(String)
+2025-12-03 12:11:29 [http-nio-8080-exec-4] INFO  c.a.s.c.SupplierClassificationController - Received request to run Step-3 classification for batch: BATCH-1764744048560-2d4b0cd3
+2025-12-03 12:11:29 [http-nio-8080-exec-4] INFO  c.a.s.s.SupplierClassificationService - Step 3: Starting Supplier Classification for batch BATCH-1764744048560-2d4b0cd3
+2025-12-03 12:11:30 [http-nio-8080-exec-4] DEBUG o.s.web.client.RestTemplate - HTTP POST https://api.openai.com/v1/chat/completions
+2025-12-03 12:11:30 [http-nio-8080-exec-4] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 12:11:30 [http-nio-8080-exec-4] DEBUG o.s.web.client.RestTemplate - Writing [{
+  "model": "gpt-4o-mini",
+  "messages": [{"role": "system", "content": "Follow the format exactly."}, {"role":"user","content": "You are an AI expert in business classification.\n\nTASK 1: Return a business classification in EXACTLY 2 to 3 words, ending with the word \"Supplier\". No leading descriptors or vague terms.\nTASK 2: Identify up to 5 real-world products/services (max 2 words each).\nTASK 3: Write a one-sentence summary of what this supplier does. Be specific, and avoid vague or filler phrases.\n\nSTRICT FORMAT:\n[Classification] | [Brief description.]\nKey Offerings: [Item1, Item2, Item3, Item4, Item5]\nNote: [Explanation]\n\nSupplier: 3M Company\nGoogle Search Results:\n3m Science. Applied To Life. 3m United States — Making Your Brand, People, And Facility Shine. No Matter Where Your Company Shows Up, Or Where Its Work Gets Done, 3m Solutions Are Here To Make A.. The 3m Company (originally The Minnesota Mining And Manufacturing Company) Is An American Multinational Conglomerate Operating In The Fields Of Industry, Worker.\n3m - Wikipedia — The 3m Company (originally The Minnesota Mining And Manufacturing Company) Is An American Multinational Conglomerate Operating In The Fields Of Industry, Worker.. The 3m Company (originally The Minnesota Mining And Manufacturing Company) Is An American Multinational Conglomerate Operating In The Fields Of Industry, Worker.\nAll 3m Products 3m United States — Our Company. About 3m 3m Careers Investor Relations Customers And Suppliers Sustainability People And Community Ethics & Compliance. News. News.. The 3m Company (originally The Minnesota Mining And Manufacturing Company) Is An American Multinational Conglomerate Operating In The Fields Of Industry, Worker.\n"}],
+  "temperature": 0
+}
+] as "application/json"
+2025-12-03 12:11:32 [http-nio-8080-exec-4] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 12:11:32 [http-nio-8080-exec-4] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json"
+2025-12-03 12:11:32 [http-nio-8080-exec-4] INFO  c.a.s.s.SupplierClassificationService - Step 3 complete: 1 rows saved into supplier_classification
+2025-12-03 12:11:32 [http-nio-8080-exec-4] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'text/plain', given [*/*] and supported [text/plain, */*, application/json, application/*+json]
+2025-12-03 12:11:32 [http-nio-8080-exec-4] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing ["Step-3 classification completed successfully for batch: BATCH-1764744048560-2d4b0cd3"]
+2025-12-03 12:11:32 [http-nio-8080-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-12-03 12:29:29 [RMI TCP Connection(31)-127.0.0.1] INFO  o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2025-12-03 12:29:29 [RMI TCP Connection(31)-127.0.0.1] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-03 12:29:29 [RMI TCP Connection(31)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-03 12:29:29 [RMI TCP Connection(31)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-12-03 12:31:50 [main] INFO  c.a.s.SupplierClassificationApplication - Starting SupplierClassificationApplication using Java 17.0.12 with PID 33316 (C:\ProcureAnalytics\Vithal\supplier-classification-service\target\classes started by Mohan.Nethala in C:\ProcureAnalytics\Vithal\supplier-classification-service)
+2025-12-03 12:31:50 [main] DEBUG c.a.s.SupplierClassificationApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-12-03 12:31:50 [main] INFO  c.a.s.SupplierClassificationApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-03 12:31:52 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-03 12:31:52 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 187 ms. Found 11 JPA repository interfaces.
+2025-12-03 12:31:53 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-03 12:31:53 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-03 12:31:53 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-12-03 12:31:53 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-03 12:31:53 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2179 ms
+2025-12-03 12:31:53 [main] DEBUG o.s.w.f.ServerHttpObservationFilter - Filter 'webMvcObservationFilter' configured for use
+2025-12-03 12:31:53 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-03 12:31:53 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@5814b4fb
+2025-12-03 12:31:53 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-03 12:31:53 [main] INFO  o.f.c.i.license.VersionPrinter - Flyway Community Edition 9.22.3 by Redgate
+2025-12-03 12:31:53 [main] INFO  o.f.c.i.license.VersionPrinter - See release notes here: https://rd.gt/416ObMi
+2025-12-03 12:31:53 [main] INFO  o.f.c.i.license.VersionPrinter - 
+2025-12-03 12:31:53 [main] INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:postgresql://localhost:5432/postgres (PostgreSQL 16.10)
+2025-12-03 12:31:53 [main] WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: PostgreSQL 16.10 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2025-12-03 12:31:53 [main] INFO  o.f.core.internal.command.DbValidate - Successfully validated 2 migrations (execution time 00:00.022s)
+2025-12-03 12:31:53 [main] INFO  o.f.core.internal.command.DbMigrate - Current version of schema "public": 1
+2025-12-03 12:31:53 [main] INFO  o.f.core.internal.command.DbMigrate - Schema "public" is up to date. No migration necessary.
+2025-12-03 12:31:53 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-03 12:31:53 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-12-03 12:31:53 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-12-03 12:31:54 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-03 12:31:54 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-03 12:31:55 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-03 12:31:55 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-03 12:31:55 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-03 12:31:56 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 9 mappings in 'requestMappingHandlerMapping'
+2025-12-03 12:31:56 [main] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**, /swagger-ui*/*swagger-initializer.js, /swagger-ui*/**] in 'resourceHandlerMapping'
+2025-12-03 12:31:56 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-12-03 12:31:56 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-12-03 12:31:57 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 3 endpoint(s) beneath base path '/actuator'
+2025-12-03 12:31:57 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-12-03 12:31:57 [main] INFO  c.a.s.SupplierClassificationApplication - Started SupplierClassificationApplication in 6.832 seconds (process running for 7.453)
+2025-12-03 12:32:05 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-03 12:32:05 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-03 12:32:05 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
+2025-12-03 12:32:05 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
+2025-12-03 12:32:05 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected FixedThemeResolver
+2025-12-03 12:32:05 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@3482b7e6
+2025-12-03 12:32:05 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.support.SessionFlashMapManager@daa6654
+2025-12-03 12:32:05 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2025-12-03 12:32:05 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2025-12-03 12:32:05 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/v1/suppliers/upload", parameters={multipart}
+2025-12-03 12:32:05 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.acceleratedinsight.supplierclassification.controller.SupplierClassificationController#uploadSupplierFile(MultipartFile, ProcessingMode)
+2025-12-03 12:32:05 [http-nio-8080-exec-1] INFO  c.a.s.c.SupplierClassificationController - Received file upload: suppliers.xlsx with mode: MANUAL
+2025-12-03 12:32:06 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - 4 suppliers found in file suppliers.xlsx for batch BATCH-1764745325273-a6f52778
+2025-12-03 12:32:06 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - Audit rows saved for batch BATCH-1764745325273-a6f52778
+2025-12-03 12:32:06 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - Supplier_input rows saved for batch BATCH-1764745325273-a6f52778
+2025-12-03 12:32:06 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - Starting Google enrichment for batch BATCH-1764745325273-a6f52778
+2025-12-03 12:32:06 [http-nio-8080-exec-1] INFO  c.a.s.s.SupplierProcessingOrchestrator - Orchestrator: Starting Step1 enrichment for batch BATCH-1764745325273-a6f52778
+2025-12-03 12:32:06 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=1St+Ayd&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 12:32:06 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 12:32:07 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 12:32:07 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 12:32:09 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=24Hr+Safety&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 12:32:09 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 12:32:10 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 12:32:10 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 12:32:12 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=3M+Company&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 12:32:12 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 12:32:13 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 12:32:13 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 12:32:15 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=48Forty&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 12:32:15 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 12:32:15 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 12:32:15 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 12:32:18 [http-nio-8080-exec-1] INFO  c.a.s.s.SupplierProcessingOrchestrator - Google enrichment completed for batch BATCH-1764745325273-a6f52778
+2025-12-03 12:32:18 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - Google enrichment successfully completed for batch BATCH-1764745325273-a6f52778
+2025-12-03 12:32:18 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - Enrichment completed for batch BATCH-1764745325273-a6f52778
+2025-12-03 12:32:18 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-12-03 12:32:18 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [BatchInitiationResponse(batchId=BATCH-1764745325273-a6f52778, success=true, message=File uploaded an (truncated)...]
+2025-12-03 12:32:18 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-12-03 12:32:31 [http-nio-8080-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/v1/suppliers/database/matching?batchId=BATCH-1764745325273-a6f52778", parameters={masked}
+2025-12-03 12:32:31 [http-nio-8080-exec-4] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.acceleratedinsight.supplierclassification.controller.SupplierClassificationController#databaseMatching(String)
+2025-12-03 12:32:31 [http-nio-8080-exec-4] INFO  c.a.s.c.SupplierClassificationController - Database Matching called for batch BATCH-1764745325273-a6f52778
+2025-12-03 12:32:31 [http-nio-8080-exec-4] INFO  c.a.s.s.SupplierProcessingOrchestrator - Database Matching requested for batch BATCH-1764745325273-a6f52778
+2025-12-03 12:32:31 [http-nio-8080-exec-4] INFO  c.a.s.s.DatabaseMatchingService - Database Matching started for batch BATCH-1764745325273-a6f52778
+2025-12-03 12:32:34 [http-nio-8080-exec-4] INFO  c.a.s.s.DatabaseMatchingService - Reference suppliers loaded: 129206, URL keys: 67788, Name keys: 86175
+2025-12-03 12:32:35 [http-nio-8080-exec-4] INFO  c.a.s.s.DatabaseMatchingService - Saved 4 match_result rows for batch BATCH-1764745325273-a6f52778 (matched=3, noMatch=1)
+2025-12-03 12:32:35 [http-nio-8080-exec-4] INFO  c.a.s.s.DatabaseMatchingService - Saved 3 enriched_ref_profile rows for batch BATCH-1764745325273-a6f52778
+2025-12-03 12:32:36 [http-nio-8080-exec-4] INFO  c.a.s.s.DatabaseMatchingService - Database Matching complete for batch BATCH-1764745325273-a6f52778
+2025-12-03 12:32:36 [http-nio-8080-exec-4] INFO  c.a.s.s.SupplierProcessingOrchestrator - Database matching summary for batch BATCH-1764745325273-a6f52778 -> Database Matching Completed. total=4, matched=3, noMatch=1, enrichedProfiles=3
+2025-12-03 12:32:36 [http-nio-8080-exec-4] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-12-03 12:32:36 [http-nio-8080-exec-4] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [BatchInitiationResponse(batchId=BATCH-1764745325273-a6f52778, success=true, message=Database Matchin (truncated)...]
+2025-12-03 12:32:36 [http-nio-8080-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-12-03 12:32:42 [http-nio-8080-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/v1/suppliers/classification?batchId=BATCH-1764745325273-a6f52778", parameters={masked}
+2025-12-03 12:32:42 [http-nio-8080-exec-3] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.acceleratedinsight.supplierclassification.controller.SupplierClassificationController#runStep3(String)
+2025-12-03 12:32:42 [http-nio-8080-exec-3] INFO  c.a.s.c.SupplierClassificationController - Received request to run Step-3 classification for batch: BATCH-1764745325273-a6f52778
+2025-12-03 12:32:42 [http-nio-8080-exec-3] INFO  c.a.s.s.SupplierClassificationService - Step 3: Starting Supplier Classification for batch BATCH-1764745325273-a6f52778
+2025-12-03 12:32:42 [http-nio-8080-exec-3] DEBUG o.s.web.client.RestTemplate - HTTP POST https://api.openai.com/v1/chat/completions
+2025-12-03 12:32:42 [http-nio-8080-exec-3] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 12:32:42 [http-nio-8080-exec-3] DEBUG o.s.web.client.RestTemplate - Writing [{
+  "model": "gpt-4o-mini",
+  "messages": [{"role": "system", "content": "Follow the format exactly."}, {"role":"user","content": "You are an AI expert in business classification.\n\nTASK 1: Return a business classification in EXACTLY 2 to 3 words, ending with the word \"Supplier\". No leading descriptors or vague terms.\nTASK 2: Identify up to 5 real-world products/services (max 2 words each).\nTASK 3: Write a one-sentence summary of what this supplier does. Be specific, and avoid vague or filler phrases.\n\nSTRICT FORMAT:\n[Classification] | [Brief description.]\nKey Offerings: [Item1, Item2, Item3, Item4, Item5]\nNote: [Explanation]\n\nSupplier: 3M Company\nGoogle Search Results:\n3m Science. Applied To Life. 3m United States — Making Your Brand, People, And Facility Shine. No Matter Where Your Company Shows Up, Or Where Its Work Gets Done, 3m Solutions Are Here To Make A.. The 3m Company (originally The Minnesota Mining And Manufacturing Company) Is An American Multinational Conglomerate Operating In The Fields Of Industry, Worker.\n3m - Wikipedia — The 3m Company (originally The Minnesota Mining And Manufacturing Company) Is An American Multinational Conglomerate Operating In The Fields Of Industry, Worker.. The 3m Company (originally The Minnesota Mining And Manufacturing Company) Is An American Multinational Conglomerate Operating In The Fields Of Industry, Worker.\nAll 3m Products 3m United States — Our Company. About 3m 3m Careers Investor Relations Customers And Suppliers Sustainability People And Community Ethics & Compliance. News. News.. The 3m Company (originally The Minnesota Mining And Manufacturing Company) Is An American Multinational Conglomerate Operating In The Fields Of Industry, Worker.\n"}],
+  "temperature": 0
+}
+] as "application/json"
+2025-12-03 12:32:44 [http-nio-8080-exec-3] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 12:32:44 [http-nio-8080-exec-3] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json"
+2025-12-03 12:32:44 [http-nio-8080-exec-3] INFO  c.a.s.s.SupplierClassificationService - Step 3 complete: 1 rows saved into supplier_classification
+2025-12-03 12:32:44 [http-nio-8080-exec-3] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'text/plain', given [*/*] and supported [text/plain, */*, application/json, application/*+json]
+2025-12-03 12:32:44 [http-nio-8080-exec-3] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing ["Step-3 classification completed successfully for batch: BATCH-1764745325273-a6f52778"]
+2025-12-03 12:32:44 [http-nio-8080-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-12-03 14:53:01 [main] INFO  c.a.s.SupplierClassificationApplication - Starting SupplierClassificationApplication using Java 17.0.12 with PID 31368 (C:\ProcureAnalytics\Vithal\supplier-classification-service\target\classes started by Mohan.Nethala in C:\ProcureAnalytics\Vithal\supplier-classification-service)
+2025-12-03 14:53:01 [main] DEBUG c.a.s.SupplierClassificationApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-12-03 14:53:01 [main] INFO  c.a.s.SupplierClassificationApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-03 14:53:02 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-03 14:53:02 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 160 ms. Found 11 JPA repository interfaces.
+2025-12-03 14:53:03 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-03 14:53:03 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-03 14:53:03 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-12-03 14:53:03 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-03 14:53:03 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1847 ms
+2025-12-03 14:53:03 [main] DEBUG o.s.w.f.ServerHttpObservationFilter - Filter 'webMvcObservationFilter' configured for use
+2025-12-03 14:53:03 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-03 14:53:03 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@33356666
+2025-12-03 14:53:03 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-03 14:53:04 [main] INFO  o.f.c.i.license.VersionPrinter - Flyway Community Edition 9.22.3 by Redgate
+2025-12-03 14:53:04 [main] INFO  o.f.c.i.license.VersionPrinter - See release notes here: https://rd.gt/416ObMi
+2025-12-03 14:53:04 [main] INFO  o.f.c.i.license.VersionPrinter - 
+2025-12-03 14:53:04 [main] INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:postgresql://localhost:5432/postgres (PostgreSQL 16.10)
+2025-12-03 14:53:04 [main] WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: PostgreSQL 16.10 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2025-12-03 14:53:04 [main] INFO  o.f.core.internal.command.DbValidate - Successfully validated 2 migrations (execution time 00:00.025s)
+2025-12-03 14:53:04 [main] INFO  o.f.core.internal.command.DbMigrate - Current version of schema "public": 1
+2025-12-03 14:53:04 [main] INFO  o.f.core.internal.command.DbMigrate - Schema "public" is up to date. No migration necessary.
+2025-12-03 14:53:04 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-03 14:53:04 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-12-03 14:53:04 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-12-03 14:53:04 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-03 14:53:04 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-03 14:53:05 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-03 14:53:05 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-03 14:53:05 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-03 14:53:06 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 9 mappings in 'requestMappingHandlerMapping'
+2025-12-03 14:53:06 [main] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**, /swagger-ui*/*swagger-initializer.js, /swagger-ui*/**] in 'resourceHandlerMapping'
+2025-12-03 14:53:07 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-12-03 14:53:07 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-12-03 14:53:07 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 3 endpoint(s) beneath base path '/actuator'
+2025-12-03 14:53:07 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-12-03 14:53:07 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-03 14:53:07 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-03 14:53:07 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-12-03 14:53:07 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-12-03 14:53:07 [main] ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2025-12-03 14:54:56 [main] INFO  c.a.s.SupplierClassificationApplication - Starting SupplierClassificationApplication using Java 17.0.12 with PID 23136 (C:\ProcureAnalytics\Vithal\supplier-classification-service\target\classes started by Mohan.Nethala in C:\ProcureAnalytics\Vithal\supplier-classification-service)
+2025-12-03 14:54:56 [main] DEBUG c.a.s.SupplierClassificationApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-12-03 14:54:56 [main] INFO  c.a.s.SupplierClassificationApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-03 14:54:57 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-03 14:54:58 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 294 ms. Found 11 JPA repository interfaces.
+2025-12-03 14:54:59 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-03 14:54:59 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-03 14:54:59 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-12-03 14:54:59 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-03 14:54:59 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3631 ms
+2025-12-03 14:55:00 [main] DEBUG o.s.w.f.ServerHttpObservationFilter - Filter 'webMvcObservationFilter' configured for use
+2025-12-03 14:55:00 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-03 14:55:00 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@3a988299
+2025-12-03 14:55:00 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-03 14:55:00 [main] INFO  o.f.c.i.license.VersionPrinter - Flyway Community Edition 9.22.3 by Redgate
+2025-12-03 14:55:00 [main] INFO  o.f.c.i.license.VersionPrinter - See release notes here: https://rd.gt/416ObMi
+2025-12-03 14:55:00 [main] INFO  o.f.c.i.license.VersionPrinter - 
+2025-12-03 14:55:00 [main] INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:postgresql://localhost:5432/postgres (PostgreSQL 16.10)
+2025-12-03 14:55:00 [main] WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: PostgreSQL 16.10 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2025-12-03 14:55:00 [main] INFO  o.f.core.internal.command.DbValidate - Successfully validated 2 migrations (execution time 00:00.031s)
+2025-12-03 14:55:00 [main] INFO  o.f.core.internal.command.DbMigrate - Current version of schema "public": 1
+2025-12-03 14:55:00 [main] INFO  o.f.core.internal.command.DbMigrate - Schema "public" is up to date. No migration necessary.
+2025-12-03 14:55:00 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-03 14:55:00 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-12-03 14:55:01 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-12-03 14:55:01 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-03 14:55:01 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-03 14:55:03 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-03 14:55:03 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-03 14:55:04 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-03 14:55:06 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 9 mappings in 'requestMappingHandlerMapping'
+2025-12-03 14:55:06 [main] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**, /swagger-ui*/*swagger-initializer.js, /swagger-ui*/**] in 'resourceHandlerMapping'
+2025-12-03 14:55:06 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-12-03 14:55:06 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-12-03 14:55:07 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 3 endpoint(s) beneath base path '/actuator'
+2025-12-03 14:55:07 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-12-03 14:55:07 [main] INFO  c.a.s.SupplierClassificationApplication - Started SupplierClassificationApplication in 12.241 seconds (process running for 12.872)
+2025-12-03 14:55:08 [RMI TCP Connection(10)-127.0.0.1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-03 14:55:08 [RMI TCP Connection(10)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-03 14:55:08 [RMI TCP Connection(10)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
+2025-12-03 14:55:08 [RMI TCP Connection(10)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
+2025-12-03 14:55:08 [RMI TCP Connection(10)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - Detected FixedThemeResolver
+2025-12-03 14:55:08 [RMI TCP Connection(10)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@6984d41a
+2025-12-03 14:55:08 [RMI TCP Connection(10)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.support.SessionFlashMapManager@7f52aba0
+2025-12-03 14:55:08 [RMI TCP Connection(10)-127.0.0.1] DEBUG o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2025-12-03 14:55:08 [RMI TCP Connection(10)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 4 ms
+2025-12-03 14:55:38 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/v1/suppliers/upload", parameters={multipart}
+2025-12-03 14:55:38 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.acceleratedinsight.supplierclassification.controller.SupplierClassificationController#uploadSupplierFile(MultipartFile, ProcessingMode)
+2025-12-03 14:55:38 [http-nio-8080-exec-1] INFO  c.a.s.c.SupplierClassificationController - Received file upload: suppliers.xlsx with mode: MANUAL
+2025-12-03 14:55:38 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - 4 suppliers found in file suppliers.xlsx for batch BATCH-1764753938120-0909c91e
+2025-12-03 14:55:38 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - Audit rows saved for batch BATCH-1764753938120-0909c91e
+2025-12-03 14:55:39 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - Supplier_input rows saved for batch BATCH-1764753938120-0909c91e
+2025-12-03 14:55:39 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - Starting Google enrichment for batch BATCH-1764753938120-0909c91e
+2025-12-03 14:55:39 [http-nio-8080-exec-1] INFO  c.a.s.s.SupplierProcessingOrchestrator - Orchestrator: Starting Step1 enrichment for batch BATCH-1764753938120-0909c91e
+2025-12-03 14:55:39 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=1St+Ayd&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 14:55:39 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 14:55:40 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 14:55:40 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 14:55:42 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=24Hr+Safety&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 14:55:42 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 14:55:42 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 14:55:42 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 14:55:45 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=3M+Company&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 14:55:45 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 14:55:45 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 14:55:45 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 14:55:47 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=48Forty&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 14:55:47 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 14:55:48 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 14:55:48 [http-nio-8080-exec-1] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 14:55:50 [http-nio-8080-exec-1] INFO  c.a.s.s.SupplierProcessingOrchestrator - Google enrichment completed for batch BATCH-1764753938120-0909c91e
+2025-12-03 14:55:50 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - Google enrichment successfully completed for batch BATCH-1764753938120-0909c91e
+2025-12-03 14:55:50 [http-nio-8080-exec-1] INFO  c.a.s.service.FileUploadService - Enrichment completed for batch BATCH-1764753938120-0909c91e
+2025-12-03 14:55:50 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-12-03 14:55:50 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [BatchInitiationResponse(batchId=BATCH-1764753938120-0909c91e, success=true, message=File uploaded an (truncated)...]
+2025-12-03 14:55:50 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-12-03 14:57:55 [http-nio-8080-exec-5] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/v1/suppliers/database/matching?batchId=BATCH-1764753938120-0909c91e", parameters={masked}
+2025-12-03 14:57:55 [http-nio-8080-exec-5] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.acceleratedinsight.supplierclassification.controller.SupplierClassificationController#databaseMatching(String)
+2025-12-03 14:57:55 [http-nio-8080-exec-5] INFO  c.a.s.c.SupplierClassificationController - Database Matching called for batch BATCH-1764753938120-0909c91e
+2025-12-03 14:57:55 [http-nio-8080-exec-5] INFO  c.a.s.s.SupplierProcessingOrchestrator - Database Matching requested for batch BATCH-1764753938120-0909c91e
+2025-12-03 14:57:55 [http-nio-8080-exec-5] INFO  c.a.s.s.DatabaseMatchingService - Database Matching started for batch BATCH-1764753938120-0909c91e
+2025-12-03 14:57:58 [http-nio-8080-exec-5] INFO  c.a.s.s.DatabaseMatchingService - Reference suppliers loaded: 129206, URL keys: 67788, Name keys: 86175
+2025-12-03 14:57:59 [http-nio-8080-exec-5] INFO  c.a.s.s.DatabaseMatchingService - Saved 4 match_result rows for batch BATCH-1764753938120-0909c91e (matched=3, noMatch=1)
+2025-12-03 14:57:59 [http-nio-8080-exec-5] INFO  c.a.s.s.DatabaseMatchingService - Saved 3 enriched_ref_profile rows for batch BATCH-1764753938120-0909c91e
+2025-12-03 14:58:00 [http-nio-8080-exec-5] INFO  c.a.s.s.DatabaseMatchingService - Database Matching complete for batch BATCH-1764753938120-0909c91e
+2025-12-03 14:58:00 [http-nio-8080-exec-5] INFO  c.a.s.s.SupplierProcessingOrchestrator - Database matching summary for batch BATCH-1764753938120-0909c91e -> Database Matching Completed. total=4, matched=3, noMatch=1, enrichedProfiles=3
+2025-12-03 14:58:00 [http-nio-8080-exec-5] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-12-03 14:58:00 [http-nio-8080-exec-5] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [BatchInitiationResponse(batchId=BATCH-1764753938120-0909c91e, success=true, message=Database Matchin (truncated)...]
+2025-12-03 14:58:00 [http-nio-8080-exec-5] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-12-03 14:58:12 [http-nio-8080-exec-6] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/v1/suppliers/classification?batchId=BATCH-1764753938120-0909c91e", parameters={masked}
+2025-12-03 14:58:12 [http-nio-8080-exec-6] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.acceleratedinsight.supplierclassification.controller.SupplierClassificationController#runStep3(String)
+2025-12-03 14:58:12 [http-nio-8080-exec-6] INFO  c.a.s.c.SupplierClassificationController - Received request to run Step-3 classification for batch: BATCH-1764753938120-0909c91e
+2025-12-03 14:58:12 [http-nio-8080-exec-6] INFO  c.a.s.s.SupplierClassificationService - Step 3: Starting Supplier Classification for batch BATCH-1764753938120-0909c91e
+2025-12-03 14:58:12 [http-nio-8080-exec-6] DEBUG o.s.web.client.RestTemplate - HTTP POST https://api.openai.com/v1/chat/completions
+2025-12-03 14:58:12 [http-nio-8080-exec-6] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 14:58:12 [http-nio-8080-exec-6] DEBUG o.s.web.client.RestTemplate - Writing [{
+  "model": "gpt-4o-mini",
+  "messages": [{"role": "system", "content": "Follow the format exactly."}, {"role":"user","content": "You are an AI expert in business classification.\n\nTASK 1: Return a business classification in EXACTLY 2 to 3 words, ending with the word \"Supplier\". No leading descriptors or vague terms.\nTASK 2: Identify up to 5 real-world products/services (max 2 words each).\nTASK 3: Write a one-sentence summary of what this supplier does. Be specific, and avoid vague or filler phrases.\n\nSTRICT FORMAT:\n[Classification] | [Brief description.]\nKey Offerings: [Item1, Item2, Item3, Item4, Item5]\nNote: [Explanation]\n\nSupplier: 3M Company\nGoogle Search Results:\n3m Science. Applied To Life. 3m United States — Making Your Brand, People, And Facility Shine. No Matter Where Your Company Shows Up, Or Where Its Work Gets Done, 3m Solutions Are Here To Make A.. The 3m Company (originally The Minnesota Mining And Manufacturing Company) Is An American Multinational Conglomerate Operating In The Fields Of Industry, Worker.\nAll 3m Products 3m United States — Our Company. About 3m 3m Careers Investor Relations Customers And Suppliers Sustainability People And Community Ethics & Compliance. News. News.. The 3m Company (originally The Minnesota Mining And Manufacturing Company) Is An American Multinational Conglomerate Operating In The Fields Of Industry, Worker.\n3m - Wikipedia — The 3m Company (originally The Minnesota Mining And Manufacturing Company) Is An American Multinational Conglomerate Operating In The Fields Of Industry, Worker.. The 3m Company (originally The Minnesota Mining And Manufacturing Company) Is An American Multinational Conglomerate Operating In The Fields Of Industry, Worker.\n"}],
+  "temperature": 0
+}
+] as "application/json"
+2025-12-03 14:58:16 [http-nio-8080-exec-6] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 14:58:16 [http-nio-8080-exec-6] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json"
+2025-12-03 14:58:16 [http-nio-8080-exec-6] INFO  c.a.s.s.SupplierClassificationService - Step 3 complete: 1 rows saved into supplier_classification
+2025-12-03 14:58:16 [http-nio-8080-exec-6] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'text/plain', given [*/*] and supported [text/plain, */*, application/json, application/*+json]
+2025-12-03 14:58:16 [http-nio-8080-exec-6] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing ["Step-3 classification completed successfully for batch: BATCH-1764753938120-0909c91e"]
+2025-12-03 14:58:16 [http-nio-8080-exec-6] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-12-03 15:32:26 [http-nio-8080-exec-9] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/v1/suppliers/upload", parameters={multipart}
+2025-12-03 15:32:26 [http-nio-8080-exec-9] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.acceleratedinsight.supplierclassification.controller.SupplierClassificationController#uploadSupplierFile(MultipartFile, ProcessingMode)
+2025-12-03 15:32:26 [http-nio-8080-exec-9] INFO  c.a.s.c.SupplierClassificationController - Received file upload: suppliers.xlsx with mode: MANUAL
+2025-12-03 15:32:26 [http-nio-8080-exec-9] INFO  c.a.s.service.FileUploadService - 5 suppliers found in file suppliers.xlsx for batch BATCH-1764756146267-fe866695
+2025-12-03 15:32:26 [http-nio-8080-exec-9] INFO  c.a.s.service.FileUploadService - Audit rows saved for batch BATCH-1764756146267-fe866695
+2025-12-03 15:32:26 [http-nio-8080-exec-9] INFO  c.a.s.service.FileUploadService - Supplier_input rows saved for batch BATCH-1764756146267-fe866695
+2025-12-03 15:32:26 [http-nio-8080-exec-9] INFO  c.a.s.service.FileUploadService - Starting Google enrichment for batch BATCH-1764756146267-fe866695
+2025-12-03 15:32:26 [http-nio-8080-exec-9] INFO  c.a.s.s.SupplierProcessingOrchestrator - Orchestrator: Starting Step1 enrichment for batch BATCH-1764756146267-fe866695
+2025-12-03 15:32:26 [http-nio-8080-exec-9] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=Calco+Pallet&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 15:32:26 [http-nio-8080-exec-9] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 15:32:26 [http-nio-8080-exec-9] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 15:32:26 [http-nio-8080-exec-9] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 15:32:28 [http-nio-8080-exec-9] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=California+Pallets&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 15:32:28 [http-nio-8080-exec-9] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 15:32:29 [http-nio-8080-exec-9] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 15:32:29 [http-nio-8080-exec-9] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 15:32:31 [http-nio-8080-exec-9] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=Canadian+Bearings&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 15:32:31 [http-nio-8080-exec-9] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 15:32:31 [http-nio-8080-exec-9] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 15:32:31 [http-nio-8080-exec-9] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 15:32:33 [http-nio-8080-exec-9] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=Cape+Electrical+Supply&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 15:32:33 [http-nio-8080-exec-9] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 15:32:34 [http-nio-8080-exec-9] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 15:32:34 [http-nio-8080-exec-9] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 15:32:36 [http-nio-8080-exec-9] DEBUG o.s.web.client.RestTemplate - HTTP GET https://www.googleapis.com/customsearch/v1?q=Cardinal+Pallet&key=AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c&cx=672752593715d4bb9&num=10
+2025-12-03 15:32:36 [http-nio-8080-exec-9] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 15:32:36 [http-nio-8080-exec-9] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 15:32:36 [http-nio-8080-exec-9] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2025-12-03 15:32:39 [http-nio-8080-exec-9] INFO  c.a.s.s.SupplierProcessingOrchestrator - Google enrichment completed for batch BATCH-1764756146267-fe866695
+2025-12-03 15:32:39 [http-nio-8080-exec-9] INFO  c.a.s.service.FileUploadService - Google enrichment successfully completed for batch BATCH-1764756146267-fe866695
+2025-12-03 15:32:39 [http-nio-8080-exec-9] INFO  c.a.s.service.FileUploadService - Enrichment completed for batch BATCH-1764756146267-fe866695
+2025-12-03 15:32:39 [http-nio-8080-exec-9] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-12-03 15:32:39 [http-nio-8080-exec-9] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [BatchInitiationResponse(batchId=BATCH-1764756146267-fe866695, success=true, message=File uploaded an (truncated)...]
+2025-12-03 15:32:39 [http-nio-8080-exec-9] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-12-03 15:32:50 [http-nio-8080-exec-10] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/v1/suppliers/database/matching?batchId=BATCH-1764756146267-fe866695", parameters={masked}
+2025-12-03 15:32:50 [http-nio-8080-exec-10] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.acceleratedinsight.supplierclassification.controller.SupplierClassificationController#databaseMatching(String)
+2025-12-03 15:32:50 [http-nio-8080-exec-10] INFO  c.a.s.c.SupplierClassificationController - Database Matching called for batch BATCH-1764756146267-fe866695
+2025-12-03 15:32:50 [http-nio-8080-exec-10] INFO  c.a.s.s.SupplierProcessingOrchestrator - Database Matching requested for batch BATCH-1764756146267-fe866695
+2025-12-03 15:32:50 [http-nio-8080-exec-10] INFO  c.a.s.s.DatabaseMatchingService - Database Matching started for batch BATCH-1764756146267-fe866695
+2025-12-03 15:32:53 [http-nio-8080-exec-10] INFO  c.a.s.s.DatabaseMatchingService - Reference suppliers loaded: 129206, URL keys: 67788, Name keys: 86175
+2025-12-03 15:32:54 [http-nio-8080-exec-10] INFO  c.a.s.s.DatabaseMatchingService - Saved 5 match_result rows for batch BATCH-1764756146267-fe866695 (matched=4, noMatch=1)
+2025-12-03 15:32:54 [http-nio-8080-exec-10] INFO  c.a.s.s.DatabaseMatchingService - Saved 4 enriched_ref_profile rows for batch BATCH-1764756146267-fe866695
+2025-12-03 15:32:54 [http-nio-8080-exec-10] INFO  c.a.s.s.DatabaseMatchingService - Database Matching complete for batch BATCH-1764756146267-fe866695
+2025-12-03 15:32:54 [http-nio-8080-exec-10] INFO  c.a.s.s.SupplierProcessingOrchestrator - Database matching summary for batch BATCH-1764756146267-fe866695 -> Database Matching Completed. total=5, matched=4, noMatch=1, enrichedProfiles=4
+2025-12-03 15:32:54 [http-nio-8080-exec-10] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-12-03 15:32:54 [http-nio-8080-exec-10] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [BatchInitiationResponse(batchId=BATCH-1764756146267-fe866695, success=true, message=Database Matchin (truncated)...]
+2025-12-03 15:32:54 [http-nio-8080-exec-10] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-12-03 15:33:00 [http-nio-8080-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/v1/suppliers/classification?batchId=BATCH-1764756146267-fe866695", parameters={masked}
+2025-12-03 15:33:00 [http-nio-8080-exec-2] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.acceleratedinsight.supplierclassification.controller.SupplierClassificationController#runStep3(String)
+2025-12-03 15:33:00 [http-nio-8080-exec-2] INFO  c.a.s.c.SupplierClassificationController - Received request to run Step-3 classification for batch: BATCH-1764756146267-fe866695
+2025-12-03 15:33:00 [http-nio-8080-exec-2] INFO  c.a.s.s.SupplierClassificationService - Step 3: Starting Supplier Classification for batch BATCH-1764756146267-fe866695
+2025-12-03 15:33:00 [http-nio-8080-exec-2] DEBUG o.s.web.client.RestTemplate - HTTP POST https://api.openai.com/v1/chat/completions
+2025-12-03 15:33:00 [http-nio-8080-exec-2] DEBUG o.s.web.client.RestTemplate - Accept=[text/plain, application/json, application/*+json, */*]
+2025-12-03 15:33:00 [http-nio-8080-exec-2] DEBUG o.s.web.client.RestTemplate - Writing [{
+  "model": "gpt-4o-mini",
+  "messages": [{"role": "system", "content": "Follow the format exactly."}, {"role":"user","content": "You are an AI expert in business classification.\n\nTASK 1: Return a business classification in EXACTLY 2 to 3 words, ending with the word \"Supplier\". No leading descriptors or vague terms.\nTASK 2: Identify up to 5 real-world products/services (max 2 words each).\nTASK 3: Write a one-sentence summary of what this supplier does. Be specific, and avoid vague or filler phrases.\n\nSTRICT FORMAT:\n[Classification] | [Brief description.]\nKey Offerings: [Item1, Item2, Item3, Item4, Item5]\nNote: [Explanation]\n\nSupplier: Calco Pallet\nGoogle Search Results:\n48forty Solutions Completes Acquisition Of Calco Pallets — Aug 25, 2022 . 48forty Solutions (48forty), A Leading National Provider Of Recycled Pallets And Pallet Management Services, Today Announced That It Has Acquired Mid-western.\nCalco Pallets Is Now 48forty — Established In 2007, Calco Pallets Is A Midwestern-based Pallet Management Company Focused On New And Recycled Pallets And Mulch Production.\nStrength Capital Partners Completes Sale Of Calco Pallet Company . — Sep 9, 2022 . Strength Capital Partners, Llc (strength) Is Pleased To Announce The Sale Of Calco Pallet Company (calco) To 48forty Solutions (48forty), A Leading National.\n"}],
+  "temperature": 0
+}
+] as "application/json"
+2025-12-03 15:33:03 [http-nio-8080-exec-2] DEBUG o.s.web.client.RestTemplate - Response 200 OK
+2025-12-03 15:33:03 [http-nio-8080-exec-2] DEBUG o.s.web.client.RestTemplate - Reading to [java.lang.String] as "application/json"
+2025-12-03 15:33:03 [http-nio-8080-exec-2] INFO  c.a.s.s.SupplierClassificationService - Step 3 complete: 1 rows saved into supplier_classification
+2025-12-03 15:33:03 [http-nio-8080-exec-2] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'text/plain', given [*/*] and supported [text/plain, */*, application/json, application/*+json]
+2025-12-03 15:33:03 [http-nio-8080-exec-2] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing ["Step-3 classification completed successfully for batch: BATCH-1764756146267-fe866695"]
+2025-12-03 15:33:03 [http-nio-8080-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
