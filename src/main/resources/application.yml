@@ -1,0 +1,152 @@
+spring:
+  application:
+    name: supplier-classification-service
+    
+  datasource:
+#    url: jdbc:postgresql://localhost:5432/supplier_classification
+#    username: ${DB_USERNAME:supplier_admin}
+#    password: ${DB_PASSWORD:supplier_pass}
+    url: jdbc:postgresql://${DB_HOST}:${DB_PORT}/${DB_NAME}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 20
+      minimum-idle: 5
+      connection-timeout: 30000
+      idle-timeout: 600000
+      max-lifetime: 1800000
+      
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        default_schema: streamlit
+        jdbc:
+          batch_size: 25
+        order_inserts: true
+        order_updates: true
+    show-sql: false
+    open-in-view: false
+    
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+    locations: classpath:db/migration
+    
+  cache:
+    type: caffeine
+    caffeine:
+      spec: maximumSize=1000,expireAfterWrite=60m
+      
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+      
+  task:
+    execution:
+      pool:
+        core-size: 10
+        max-size: 50
+        queue-capacity: 100
+        
+server:
+  port: 8080
+  error:
+    include-message: always
+    include-binding-errors: always
+    
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+  endpoint:
+    health:
+      show-details: always
+      
+# External API Configuration
+external:
+  google:
+    api-key: ${GOOGLE_API_KEY:AIzaSyC_yUTdvl_rnpHo1ef24Ogpdym5Bc59c_c}
+    cse-id: ${GOOGLE_CSE_ID:672752593715d4bb9}
+    max-results: 10
+    timeout-seconds: 30
+    
+  openai:
+    api-key: ${OPENAI_API_KEY}
+    model:
+      gpt4: gpt-4o
+      gpt35: gpt-3.5-turbo
+    max-tokens: 2000
+    temperature: 0.3
+    timeout-seconds: 60
+    
+# Application Configuration
+app:
+  classification:
+    batch-size: 10
+    max-retries: 3
+    retry-delay-ms: 1000
+    confidence-threshold: 0.7
+    
+  matching:
+    similarity-threshold: 0.85
+    exact-match-threshold: 0.95
+    fuzzy-ratio-threshold: 80
+    max-candidates: 20
+    
+  enrichment:
+    blocked-domains:
+      - facebook.com
+      - twitter.com
+      - linkedin.com
+      - instagram.com
+      - youtube.com
+      - wikipedia.org
+      - reddit.com
+    rate-limit:
+      requests-per-second: 10
+      
+  processing:
+    thread-pool-size: 10
+    queue-capacity: 100
+    
+logging:
+  level:
+    root: INFO
+    com.acceleratedinsight: DEBUG
+    org.springframework.web: DEBUG
+    org.hibernate: INFO
+    
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+    
+  file:
+    name: logs/supplier-classification.log
+    max-size: 10MB
+    max-history: 30
+    
+# Springdoc OpenAPI Configuration
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    enabled: true
+    
+# Token Tracking Configuration
+token:
+  tracking:
+    enabled: true
+    pricing:
+      gpt-4o:
+        input: 0.00125
+        output: 0.005
+      gpt-3.5-turbo:
+        input: 0.00025
+        output: 0.001
