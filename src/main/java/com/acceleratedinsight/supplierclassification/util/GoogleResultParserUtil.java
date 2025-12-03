@@ -4,6 +4,7 @@ import java.net.URI;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
+import java.util.Locale;
 
 import com.acceleratedinsight.supplierclassification.dto.GoogleSearchResultDto;
 import com.fasterxml.jackson.databind.JsonNode;
@@ -37,13 +38,12 @@ public class GoogleResultParserUtil {
 			while (it.hasNext()) {
 				JsonNode item = it.next();
 
-				String title = cleanText(item.path("title").asText(""));
-				String snippet = cleanText(item.path("snippet").asText(""));
+				String rawTitle = item.path("title").asText("");
+				String rawSnippet = item.path("snippet").asText("");
 				String link = item.path("link").asText("").trim();
 
-				// if (!link.isBlank() && !UrlValidator.isValidHttpUrl(link)) {
-				// continue;
-				// }
+				String title = cleanText(rawTitle);
+				String snippet = cleanText(rawSnippet);
 
 				JsonNode pagemap = item.path("pagemap");
 				String companyType = extractCompanyType(pagemap, items);
@@ -64,10 +64,8 @@ public class GoogleResultParserUtil {
 				}
 			}
 
-			String firstUrl = chooseFirstUrlByName(urls, supplierName);
-
 			return GoogleSearchResultDto.builder().supplierName(supplierName).titles(titles).snippets(snippets)
-					.urls(urls).firstUrl(firstUrl).build();
+					.urls(urls).firstUrl("").build();
 
 		} catch (Exception e) {
 			return emptyResult(supplierName);
@@ -79,7 +77,6 @@ public class GoogleResultParserUtil {
 			return "";
 		}
 
-		// Loop through ALL entries, like Python
 		for (String section : PAGEMAP_SECTIONS) {
 			JsonNode sectionNode = pagemap.path(section);
 
@@ -93,12 +90,11 @@ public class GoogleResultParserUtil {
 			}
 		}
 
-		// Wikipedia fallback (already similar to Python)
 		if (allItems != null && allItems.isArray()) {
 			Iterator<JsonNode> it = allItems.elements();
 			while (it.hasNext()) {
 				JsonNode item = it.next();
-				String link = item.path("link").asText("").toLowerCase();
+				String link = item.path("link").asText("").toLowerCase(Locale.ROOT);
 
 				if (link.contains("wikipedia")) {
 					String snippet = item.path("snippet").asText("");
@@ -127,34 +123,34 @@ public class GoogleResultParserUtil {
 			return "";
 		}
 
-		// Same regex behaviour as Python
-		t = t.replaceAll("\\s*\\|\\s*", " "); // remove " | "
-		t = t.replaceAll("\\.{2,}", "."); // collapse multiple dots
-		t = t.replaceAll("[^a-zA-Z0-9,.()&%$£@!?:;'\\s-]", ""); // remove unwanted chars
+		t = t.replaceAll("\\s*\\|\\s*", " ");
+		t = t.replaceAll("\\.{2,}", ".");
+		t = t.replaceAll("[^a-zA-Z0-9,.()&%$£@!?:;'\\s-]", "");
 
 		t = t.trim();
-
-		// Approximate Python .title()
 		if (t.isEmpty()) {
 			return "";
 		}
 
-		String[] words = t.toLowerCase().split("\\s+");
-		StringBuilder sb = new StringBuilder();
-		for (String w : words) {
-			if (w.isEmpty())
-				continue;
-			sb.append(Character.toUpperCase(w.charAt(0)));
-			if (w.length() > 1) {
-				sb.append(w.substring(1));
+		StringBuilder sb = new StringBuilder(t.length());
+		boolean startOfWord = true;
+
+		for (char c : t.toLowerCase(Locale.ROOT).toCharArray()) {
+			if (Character.isWhitespace(c)) {
+				startOfWord = true;
+				sb.append(c);
+			} else if (startOfWord) {
+				sb.append(Character.toUpperCase(c));
+				startOfWord = false;
+			} else {
+				sb.append(c);
 			}
-			sb.append(' ');
 		}
 		return sb.toString().trim();
 	}
 
 	/**
-	 * Extracts the root domain exactly like Python's tldextract. Examples:
+	 * Extracts the root domain like Python's tldextract:
 	 * https://sub.example.com/path -> example.com https://something.gov.in ->
 	 * something.gov.in https://shop.amazon.co.uk -> amazon.co.uk
 	 */
@@ -169,7 +165,7 @@ public class GoogleResultParserUtil {
 				return "";
 			}
 
-			host = host.toLowerCase();
+			host = host.toLowerCase(Locale.ROOT);
 			if (host.startsWith("www.")) {
 				host = host.substring(4);
 			}
@@ -177,14 +173,13 @@ public class GoogleResultParserUtil {
 			try {
 				InternetDomainName domainName = InternetDomainName.from(host);
 				if (domainName.isUnderPublicSuffix()) {
-					return domainName.topPrivateDomain().toString();
+					return domainName.topPrivateDomain().toString().toLowerCase(Locale.ROOT);
 				} else if (domainName.hasPublicSuffix()) {
-					return domainName.toString();
+					return domainName.toString().toLowerCase(Locale.ROOT);
 				} else {
 					return host;
 				}
 			} catch (Exception e) {
-				// fallback if invalid domain
 				return host;
 			}
 
@@ -193,27 +188,54 @@ public class GoogleResultParserUtil {
 		}
 	}
 
-	public static String chooseFirstUrlByName(List<String> urls, String companyName) {
+	/**
+	 * This is the closest equivalent to Python's extract_first_url:
+	 *
+	 * - Ignore non-URL / invalid strings. - Skip blocked domains. - Convert each
+	 * URL into a domain via extractDomain(). - Prefer a domain that contains the
+	 * cleaned supplier name. - Otherwise, return the first valid domain.
+	 */
+	public static String chooseFirstUrlWithBlockedDomains(List<String> urls, String companyName,
+			List<String> blockedDomains) {
 		if (urls == null || urls.isEmpty()) {
 			return "";
 		}
 
 		List<String> validDomains = new ArrayList<>();
+
 		for (String url : urls) {
-			String domain = extractDomain(url);
-			if (!domain.isBlank()) {
-				validDomains.add(domain);
+			if (url == null || url.isBlank()) {
+				continue;
 			}
+			String trimmed = url.trim();
+
+			String lower = trimmed.toLowerCase(Locale.ROOT);
+			if (!(lower.startsWith("http://") || lower.startsWith("https://"))) {
+				continue;
+			}
+
+			String domain = extractDomain(trimmed);
+			if (domain.isBlank()) {
+				continue;
+			}
+
+			if (blockedDomains != null && blockedDomains.contains(domain)) {
+				continue;
+			}
+
+			validDomains.add(domain);
 		}
 
 		if (validDomains.isEmpty()) {
 			return "";
 		}
 
-		String companyClean = companyName == null ? "" : companyName.replaceAll("\\s+", "").toLowerCase();
+		String companyClean = companyName == null ? ""
+				: companyName.replaceAll("[^a-zA-Z0-9]", "").toLowerCase(Locale.ROOT);
 
 		for (String domain : validDomains) {
-			if (!companyClean.isBlank() && domain.replace(".", "").contains(companyClean)) {
+			String d = domain.replace(".", "").toLowerCase(Locale.ROOT);
+			if (!companyClean.isBlank() && d.contains(companyClean)) {
 				return "www." + domain;
 			}
 		}

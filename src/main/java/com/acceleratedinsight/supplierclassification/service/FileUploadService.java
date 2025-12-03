@@ -39,24 +39,20 @@ public class FileUploadService {
 
 			List<String> supplierNames = excelReaderService.extractSupplierNames(file.getInputStream());
 			log.info("{} suppliers found in file {} for batch {}", supplierNames.size(), origFilename, batchId);
+			log.info("Supplier Names after extraction from the excel : {}", supplierNames);
 
 			Audit audit = Audit.builder().batchId(batchId).fileName(origFilename).processingStatus("UPLOADED")
-					.uploadedBy(null) // fill if you have user info
-					.build();
+					.uploadedBy(null).build();
 			auditRepository.save(audit);
 
 			log.info("Audit rows saved for batch {}", batchId);
-			
-			List<SupplierInput> inputs = supplierNames.stream()
-                    .map(name -> SupplierInput.builder()
-                            .batchId(batchId)
-                            .supplierName(name)
-                            .build())
-                    .toList();
 
-            supplierInputRepository.saveAll(inputs);
-            
-            log.info("Supplier_input rows saved for batch {}", batchId);
+			List<SupplierInput> inputs = supplierNames.stream()
+					.map(name -> SupplierInput.builder().batchId(batchId).supplierName(name).build()).toList();
+
+			supplierInputRepository.saveAll(inputs);
+
+			log.info("Supplier_input rows saved for batch {}", batchId);
 
 			try {
 				log.info("Starting Google enrichment for batch {}", batchId);

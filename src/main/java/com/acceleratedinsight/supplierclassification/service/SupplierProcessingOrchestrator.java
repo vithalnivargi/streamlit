@@ -33,6 +33,8 @@ public class SupplierProcessingOrchestrator {
         log.info("Orchestrator: Starting Step1 enrichment for batch {}", batchId);
 
         List<SupplierInput> suppliers = supplierInputRepository.findByBatchId(batchId);
+        
+        log.info("Supplier Names from the supplier input table : {}",suppliers);
 
         for (SupplierInput s : suppliers) {
             try {

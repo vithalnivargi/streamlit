@@ -1,8 +1,8 @@
 package com.acceleratedinsight.supplierclassification.service;
 
-import java.net.URLEncoder;
-import java.nio.charset.StandardCharsets;
+import java.net.URI;
 import java.util.List;
+import java.util.Locale;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.http.HttpEntity;
@@ -12,6 +12,7 @@ import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Service;
 import org.springframework.web.client.RestTemplate;
+import org.springframework.web.util.UriComponentsBuilder;
 
 import com.acceleratedinsight.supplierclassification.dto.GoogleSearchResultDto;
 import com.acceleratedinsight.supplierclassification.util.GoogleResultParserUtil;
@@ -33,52 +34,47 @@ public class GoogleEnrichmentService {
 	private final BlockedDomainService blockedDomainService;
 	private final RestTemplate restTemplate = new RestTemplate();
 
+	private static final String GOOGLE_CSE_BASE_URL = "https://www.googleapis.com/customsearch/v1";
+
 	public GoogleSearchResultDto search(String companyName) {
 		try {
-			String q = URLEncoder.encode(companyName, StandardCharsets.UTF_8);
-			String url = String.format("https://www.googleapis.com/customsearch/v1?q=%s&key=%s&cx=%s&num=10", q, apiKey,
-					cseId);
+			// Raw supplier name – should match Python
+			log.info("Google enrichment search query (raw): '{}'", companyName);
+
+			// Build URI: Spring will encode spaces, '&', etc. once.
+			URI uri = UriComponentsBuilder.fromHttpUrl(GOOGLE_CSE_BASE_URL).queryParam("q", companyName) // raw value
+					.queryParam("key", apiKey).queryParam("cx", cseId).queryParam("num", 10).build() // build with raw
+																										// values
+					.encode() // encode them
+					.toUri();
+
+			log.info("Google URI used for request: {}", uri);
 
 			HttpHeaders headers = new HttpHeaders();
 			headers.setAccept(List.of(MediaType.APPLICATION_JSON));
 			HttpEntity<Void> entity = new HttpEntity<>(headers);
 
-			ResponseEntity<String> resp = restTemplate.exchange(url, HttpMethod.GET, entity, String.class);
+			ResponseEntity<String> resp = restTemplate.exchange(uri, HttpMethod.GET, entity, String.class);
 
 			if (!resp.getStatusCode().is2xxSuccessful() || resp.getBody() == null) {
 				log.warn("Google CSE returned non-2xx for {} : {}", companyName, resp.getStatusCode());
 				return GoogleResultParserUtil.emptyResult(companyName);
 			}
 
-			GoogleSearchResultDto rawResult = GoogleResultParserUtil.parseJson(resp.getBody(), companyName);
-			return applyBlockedDomains(rawResult);
+			GoogleSearchResultDto parsed = GoogleResultParserUtil.parseJson(resp.getBody(), companyName);
+
+			List<String> blockedDomains = blockedDomainService.getActiveBlockedDomains().stream()
+					.filter(d -> d != null && !d.isBlank()).map(d -> d.toLowerCase(Locale.ROOT).trim()).toList();
+
+			String firstUrl = GoogleResultParserUtil.chooseFirstUrlWithBlockedDomains(parsed.getUrls(),
+					parsed.getSupplierName(), blockedDomains);
+
+			return GoogleSearchResultDto.builder().supplierName(parsed.getSupplierName()).titles(parsed.getTitles())
+					.snippets(parsed.getSnippets()).urls(parsed.getUrls()).firstUrl(firstUrl).build();
 
 		} catch (Exception ex) {
 			log.error("Google enrichment call failed for {}: {}", companyName, ex.getMessage(), ex);
 			return GoogleResultParserUtil.emptyResult(companyName);
 		}
-	}
-
-	private GoogleSearchResultDto applyBlockedDomains(GoogleSearchResultDto raw) {
-		List<String> blocked = blockedDomainService.getActiveBlockedDomains();
-
-		if (raw.getUrls() == null || raw.getUrls().isEmpty()) {
-			return raw;
-		}
-
-		List<String> filteredUrls = raw.getUrls().stream().filter(url -> {
-			String domain = GoogleResultParserUtil.extractDomain(url);
-			return !blocked.contains(domain);
-		}).toList();
-
-		String newFirstUrl;
-		if (filteredUrls.isEmpty()) {
-			newFirstUrl = "";
-		} else {
-			newFirstUrl = GoogleResultParserUtil.chooseFirstUrlByName(filteredUrls, raw.getSupplierName());
-		}
-
-		return GoogleSearchResultDto.builder().supplierName(raw.getSupplierName()).titles(raw.getTitles())
-				.snippets(raw.getSnippets()).urls(filteredUrls).firstUrl(newFirstUrl).build();
 	}
 }
